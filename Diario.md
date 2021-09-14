@@ -23,7 +23,7 @@
 **Tasks**:
 1. Controllo funzionamento download dati dal server (API file "Server.jl")
 2. Imparare a creare docstrings in Julia
-3. Aggiunta del README
+3. Aggiunta del README [V]
 4. Revisione issue #16: isnan() vs ismissing()
 5. Revisione issue #14: Grep non tradotti [V]
 6. Revisione issue #32: sprintf() con format strings
