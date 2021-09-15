@@ -41,6 +41,6 @@
 1. Capire come effettuare download automatico dei dati
 2. Issue #35 Commenti e docstring
 3. Issue #30 Metodo "get()"
-4. Issue #34 Controlare i join()
+4. Issue #34 Controlare i join() [V]
 5. Issue #2 "orcitdirection"
 6. Issue #22 Dizionari piccoli 
