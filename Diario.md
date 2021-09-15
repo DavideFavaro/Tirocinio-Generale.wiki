@@ -18,7 +18,7 @@
 
 ## 14/09/2021
 
-**Orario**: 8:40 - 
+**Orario**: 8:40 - 13:10
 
 **Tasks**:
 1. Controllo funzionamento download dati dal server (API file "Server.jl")
@@ -27,3 +27,20 @@
 4. Revisione issue #16: isnan() vs ismissing() [V]
 5. Revisione issue #14: Grep non tradotti [V]
 6. Revisione issue #32: sprintf() con format strings
+
+
+
+***
+
+
+##15/09/2021
+
+**Orario**: 8:40 -
+
+**Tasks**:
+1. Capire come effettuare download automatico dei dati
+2. Issue #35 Commenti e docstring
+3. Issue #30 Metodo "get()"
+4. Issue #34 Controlare i join()
+5. Issue #2 "orcitdirection"
+6. Issue #22 Dizionari piccoli 
