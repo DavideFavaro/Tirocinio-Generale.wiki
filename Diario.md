@@ -4,7 +4,7 @@
 
 **Tasks**:
 1. Controllare il download [V]
-2. Imparare come effettuare queries per i dati satellitari
+2. Imparare come effettuare queries per i dati satellitari [V]
 3. Rendere il download modulare almeno per le credenziali di accesso [V]
 4. Capire come selezionare un dato prodotto [V]
 5. Issue #22 Dizionari piccoli
