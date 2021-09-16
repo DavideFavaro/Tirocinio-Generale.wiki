@@ -1,19 +1,31 @@
-## 13/09/2021
+## 16/09/2021
 
-**Orario**: 8:40 - 13:15
+**Orario**: 8:40 - 12:35
 
 **Tasks**:
-1. Installare e predisporre VSCode e i file [V]
-2. Aggiungere collaboratori su Github [V]
-3. Predisporre la wiki [V]
-4. Pulizia e aggiunta del "Readme"
-5. Revisione issue #32: "sprintf()" con format strings
-6. Revisione issue #23: creazione dataframes [V]
+1. Controllare il download
+2. Imparare come effettuare queries per i dati satellitari
+3. Rendere il download modulare almeno per le credenziali di accesso
+4. Capire come selezionare un dato prodotto
+5. Issue #22 Dizionari piccoli
+6. Issue #2 "orbitdirection"
+
+
+## 15/09/2021
+
+**Orario**: 8:40 - 12:35
+
+**Tasks**:
+1. Capire come effettuare download automatico dei dati
+2. Issue #35 Commenti e docstring
+3. Issue #30 Metodo "get()"
+4. Issue #34 Controlare i join() [V]
+5. Issue #2 "orbitdirection"
+6. Issue #22 Dizionari piccoli
 
 
 
 ***
-
 
 
 ## 14/09/2021
@@ -33,14 +45,14 @@
 ***
 
 
-## 15/09/2021
+## 13/09/2021
 
-**Orario**: 8:40 -
+**Orario**: 8:40 - 13:15
 
 **Tasks**:
-1. Capire come effettuare download automatico dei dati
-2. Issue #35 Commenti e docstring
-3. Issue #30 Metodo "get()"
-4. Issue #34 Controlare i join() [V]
-5. Issue #2 "orcitdirection"
-6. Issue #22 Dizionari piccoli 
+1. Installare e predisporre VSCode e i file [V]
+2. Aggiungere collaboratori su Github [V]
+3. Predisporre la wiki [V]
+4. Pulizia e aggiunta del "Readme"
+5. Revisione issue #32: "sprintf()" con format strings
+6. Revisione issue #23: creazione dataframes [V]
