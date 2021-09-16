@@ -3,9 +3,9 @@
 **Orario**: 8:40 - 12:35
 
 **Tasks**:
-1. Controllare il download
+1. Controllare il download [V]
 2. Imparare come effettuare queries per i dati satellitari
-3. Rendere il download modulare almeno per le credenziali di accesso
+3. Rendere il download modulare almeno per le credenziali di accesso [V]
 4. Capire come selezionare un dato prodotto [V]
 5. Issue #22 Dizionari piccoli
 6. Issue #2 "orbitdirection"
