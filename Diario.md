@@ -7,7 +7,7 @@
 2. Implementare il parsing dei dati scaricati
 3. Trasformare i dati parsati in dataframes
 4. Verificare se c'è un modo più efficiente di creare i dataframes senza passare per il download dei file [V]
-5. Controllo preliminare alle strutture dati da usare per i file scaricati
+5. Controllo preliminare alle strutture dati da usare per i file scaricati [V]
 6. Controllare come trasformare l'archivio scaricato
 
 
