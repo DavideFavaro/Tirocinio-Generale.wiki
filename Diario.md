@@ -1,3 +1,17 @@
+## 17/09/2021
+
+**Orario**: 8:40 - 13:10
+
+**Tasks**:
+1. Imparare ad usare CombinedParsers
+2. Implementare il parsing dei dati scaricati
+3. Trasformare i dati parsati in dataframes
+4. Verificare se c'è un modo più efficiente di creare i dataframes senza passare per il download dei file
+5. Controllo preliminare alle strutture dati da usare per i file scaricati
+6. Controllare come trasformare l'archivio scaricato
+
+
+
 ## 16/09/2021
 
 **Orario**: 8:40 - 12:35
