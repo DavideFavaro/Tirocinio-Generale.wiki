@@ -3,7 +3,7 @@
 **Orario**: 8:40 - 13:10
 
 **Tasks**:
-1. Imparare ad usare CombinedParsers
+1. Imparare ad usare CombinedParsers [V]
 2. Implementare il parsing dei dati scaricati
 3. Trasformare i dati parsati in dataframes
 4. Verificare se c'è un modo più efficiente di creare i dataframes senza passare per il download dei file [V]
