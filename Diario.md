@@ -6,9 +6,9 @@
 1. Correggere i tipi dei dati nel dataframe
 2. Controllo del parsing
 3. Testing del download dei file xml
-4. Controllare le fonti da cui vengono scaricati i dati nelle API
+4. Download dei file con l'id come nome
 5. Controllare come trasformare l'archivio scaricato
-6. Controllo librerie grafiche
+6. Issue #39 Limite al download
 
 
 ***
