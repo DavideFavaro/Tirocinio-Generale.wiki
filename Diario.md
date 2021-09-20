@@ -1,3 +1,19 @@
+## 20/09/2021
+
+**Orario**: 8:40 - 12:15
+
+**Tasks**:
+1. Correggere i tipi dei dati nel dataframe
+2. Controllo del parsing
+3. Testing del download dei file xml
+4. Controllare le fonti da cui vengono scaricati i dati nelle API
+5. Controllare come trasformare l'archivio scaricato
+6. Controllo librerie grafiche
+
+
+***
+
+
 ## 17/09/2021
 
 **Orario**: 8:40 - 13:10
@@ -11,6 +27,8 @@
 6. Controllare come trasformare l'archivio scaricato
 
 
+***
+
 
 ## 16/09/2021
 
@@ -23,6 +41,9 @@
 4. Capire come selezionare un dato prodotto [V]
 5. Issue #22 Dizionari piccoli
 6. Issue #2 "orbitdirection"
+
+
+***
 
 
 ## 15/09/2021
