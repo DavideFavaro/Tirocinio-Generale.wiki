@@ -6,7 +6,7 @@
 1. Correggere i tipi dei dati nel dataframe
 2. Controllo del parsing [V]
 3. Testing del download dei file xml [V]
-4. Download dei file con l'id come nome
+4. Download dei file con l'id come nome [V]
 5. Controllare come trasformare l'archivio scaricato
 6. Issue #39 Limite al download [V]
 
