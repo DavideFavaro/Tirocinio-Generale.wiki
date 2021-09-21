@@ -1,3 +1,19 @@
+## 21/09/2021
+
+**Orario**: 8:40 - 13:15
+
+**Tasks**:
+1. Controllare la conversione delle date
+2. Controllare la conversione degli altri tipi nel df (issue #38)
+3. Creazione del df passando per stdio e non salvataggio degli xml (issue #40)
+4. Testare il salvatagio in memoria dei df
+5. Verificare il contenuto dei metadati scaricabili
+6. Controllare la trasformazione dell'archivio scaricato
+
+
+***
+
+
 ## 20/09/2021
 
 **Orario**: 8:40 - 12:15
