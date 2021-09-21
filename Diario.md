@@ -5,10 +5,10 @@
 **Tasks**:
 1. Controllare la conversione delle date [V]
 2. Controllare la conversione degli altri tipi nel df (issue #38) [V]
-3. Creazione del df passando per stdio e non salvataggio degli xml (issue #40)
-4. Testare il salvatagio in memoria dei df
-5. Verificare il contenuto dei metadati scaricabili
-6. Controllare la trasformazione dell'archivio scaricato
+3. Controllare come aggiungere le unità di misura ai dati nel df
+4. Creazione del df passando per stdio e non salvataggio degli xml (issue #40)
+5. Testare il salvataggio in memoria dei df
+6. Verificare il contenuto dei metadati scaricabili
 
 
 ***
