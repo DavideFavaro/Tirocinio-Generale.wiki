@@ -5,8 +5,8 @@
 
 **Tasks**:
 1. Creazione del df passando per stdio e non salvataggio degli xml (issue #40)
-2. Controllare come ottenere i metadati di un prodotto
-3. Verificare il contenuto dei metadati di un prodotto scaricato
+2. Controllare come ottenere i metadati di un prodotto [V]
+3. Verificare il contenuto dei metadati di un prodotto scaricato [V]
 4. Controllare come gesire i file .zip
 5. Creazione tabella delle unità di misura [V]
 6. Test salvataggio del df [V]
