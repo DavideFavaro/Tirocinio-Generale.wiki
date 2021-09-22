@@ -1,3 +1,20 @@
+## 22/09/2021
+
+**Orario**: 8:40 -
+
+
+**Tasks**:
+1. Creazione del df passando per stdio e non salvataggio degli xml (issue #40)
+2. Controllare come ottenere i metadati di un prodotto
+3. Verificare il contenuto dei metadati di un prodotto scaricato
+4. Creazione funzione per portare i dati allo stesso ordine di grandezza
+5. Creazione tabella delle unità di misura 
+6.  
+
+
+***
+
+
 ## 21/09/2021
 
 **Orario**: 8:40 - 13:15
