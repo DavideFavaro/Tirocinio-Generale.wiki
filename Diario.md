@@ -9,7 +9,7 @@
 3. Verificare il contenuto dei metadati di un prodotto scaricato
 4. Creazione funzione per portare i dati allo stesso ordine di grandezza
 5. Creazione tabella delle unità di misura 
-6.  
+6. Test salvataggio del df [V]
 
 
 ***
