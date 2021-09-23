@@ -1,3 +1,20 @@
+## 23/09/2021
+
+**Orario**: 8:50 - 12:15, 
+
+
+**Tasks**:
+1. Creazione del df passando per stdio e non salvataggio degli xml (issue #40)
+2. Controllare come gesire i file .zip
+3. Controllare i pacchetti della serie Pkg
+4. Creazione funzione per la conversione dei dati nel df
+5. Testing per la rappresentazione dei file nc
+6. Testing per la visualizzazione dei file nc
+
+
+***
+
+
 ## 22/09/2021
 
 **Orario**: 8:40 - 12:15, 12:45 - 14:50
