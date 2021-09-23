@@ -4,7 +4,7 @@
 
 
 **Tasks**:
-1. Creazione del df passando per stdio e non salvataggio degli xml (issue #40)
+1. Creazione del df passando per stdio e non salvataggio degli xml (issue #40) [V]
 2. Controllare come gesire i file .zip
 3. Controllare i pacchetti della serie Pkg
 4. Creazione funzione per la conversione dei dati nel df
