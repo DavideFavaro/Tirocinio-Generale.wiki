@@ -9,7 +9,7 @@
 3. Creazione prototipo di funzione per la conversione dei dati nel df
 4. Testing per la rappresentazione dei file nc
 5. Testing per la visualizzazione dei file nc
-6. Controllo dei pacchetti per la gestione dei file nc
+6. Inizio lavoro sull'interfaccia grafica
 
 
 ***
