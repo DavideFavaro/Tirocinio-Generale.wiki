@@ -9,7 +9,7 @@
 3. Capire come creare una web app usando Genie [V]
 4. Capire come creare e modificare l'ui
 5. Testare la funzione per la gestione degli zip [V]
-6. Capire come gestire i file .nc
+6. Capire come gestire i file .nc [V]
 
 
 ***
