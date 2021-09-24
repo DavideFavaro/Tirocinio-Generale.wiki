@@ -1,3 +1,20 @@
+## 24/09/2021
+
+**Orario**: 8:40 - 9:00,
+
+
+**Tasks**:
+1. Incontro con il prof. Lucchese
+2. Controllo gestione dei file zip
+3. Creazione prototipo di funzione per la conversione dei dati nel df
+4. Testing per la rappresentazione dei file nc
+5. Testing per la visualizzazione dei file nc
+6. Controllo dei pacchetti per la gestione dei file nc
+
+
+***
+
+
 ## 23/09/2021
 
 **Orario**: 8:50 - 12:15, 13:00 - 15:40
