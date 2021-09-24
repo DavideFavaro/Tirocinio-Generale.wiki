@@ -4,12 +4,12 @@
 
 
 **Tasks**:
-1. Incontro con il prof. Lucchese
-2. Controllo gestione dei file zip
-3. Creazione prototipo di funzione per la conversione dei dati nel df
-4. Testing per la rappresentazione dei file nc
-5. Testing per la visualizzazione dei file nc
-6. Inizio lavoro sull'interfaccia grafica
+1. Incontro con il prof. Lucchese [V]
+2. Inizio lavoro sull'interfaccia grafica
+3. Capire come creare una web app usando Genie [V]
+4. Capire come creare e modificare l'ui
+5. Testare la funzione per la gestione degli zip [V]
+6. Capire come gestire i file .nc
 
 
 ***
