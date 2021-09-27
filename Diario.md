@@ -1,6 +1,23 @@
+## 27/09/2021
+
+**Orario**: 8:40 - 12:15
+
+
+**Tasks**:
+1. Inizio lavoro sull'interfaccia grafica
+2. Test creazione app con Genie
+3. Capire come creare e modificare l'ui
+4. Tentare di creare un'interfaccia per la rappresentazione dei dati scaricati
+5. Capire come passare i dati scaricati all'applicazione
+6. Capire come selezionare i dati in base a parametri inseriti dall'utente
+
+
+***
+
+
 ## 24/09/2021
 
-**Orario**: 8:40 - 9:00, 9:05 -12:15, 12:45 - 15:00
+**Orario**: 8:40 - 9:00, 9:05 - 12:15, 12:45 - 15:00
 
 
 **Tasks**:
