@@ -5,8 +5,8 @@
 
 **Tasks**:
 1. Inizio lavoro sull'interfaccia grafica
-2. Test creazione app con Genie
-3. Capire come creare e modificare l'ui
+2. Test creazione app con Genie [V]
+3. Capire come creare e modificare l'ui [V]
 4. Tentare di creare un'interfaccia per la rappresentazione dei dati scaricati
 5. Capire come passare i dati scaricati all'applicazione
 6. Capire come selezionare i dati in base a parametri inseriti dall'utente
