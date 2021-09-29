@@ -6,9 +6,9 @@
 **Tasks**:
 1. Inizio lavoro sull'interfaccia grafica
 2. Imparare ad usare Stipple
-3. Testare il funzionamento dell'applicazione
-4. Tentare di creare un'interfaccia per la rappresentazione dei dati scaricati
-5. Capire come passare i dati scaricati all'applicazione
+3. Testare il funzionamento dell'applicazione [V]
+4. Tentare di creare un'interfaccia per la rappresentazione dei dati scaricati [V]
+5. Capire come passare i dati scaricati all'applicazione [V]
 6. Capire come selezionare i dati in base a parametri inseriti dall'utente
 
 
