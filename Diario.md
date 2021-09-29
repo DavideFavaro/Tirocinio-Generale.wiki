@@ -1,3 +1,20 @@
+## 29/09/2021
+
+**Orario**: 8:40 - 13:15
+
+
+**Tasks**:
+1. Inizio lavoro sull'interfaccia grafica
+2. Imparare ad usare Stipple
+3. Testare il funzionamento dell'applicazione
+4. Tentare di creare un'interfaccia per la rappresentazione dei dati scaricati
+5. Capire come passare i dati scaricati all'applicazione
+6. Capire come selezionare i dati in base a parametri inseriti dall'utente
+
+
+***
+
+
 ## 28/09/2021
 
 **Orario**: 8:50 - 13:15
