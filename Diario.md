@@ -1,3 +1,20 @@
+## 30/09/2021 Smart
+
+**Orario**: 8:40 - 12:15, 
+
+
+**Tasks**:
+1. Inizio lavoro sull'interfaccia grafica
+2. Imparare ad usare Stipple
+3. Capire come selezionare i dati in base a parametri inseriti dall'utente
+4. Migliorare l'interfaccia grafica
+5. Imparare la sintassi per l'ui
+6. Imparare a creare grafici
+
+
+***
+
+
 ## 29/09/2021 In Presenza
 
 **Orario**: 8:40 - 13:15
