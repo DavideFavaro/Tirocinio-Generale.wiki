@@ -1,6 +1,6 @@
 ## 30/09/2021 Smart
 
-**Orario**: 8:40 - 12:15, 13:00 -
+**Orario**: 8:40 - 12:15, 13:00 - 16:30
 
 
 **Tasks**:
@@ -9,7 +9,7 @@
 3. Capire come selezionare i dati in base a parametri inseriti dall'utente
 4. Migliorare l'interfaccia grafica
 5. Imparare la sintassi per l'ui
-6. Imparare a creare grafici
+6. Testare come selezione le feature [V]
 
 
 ***
