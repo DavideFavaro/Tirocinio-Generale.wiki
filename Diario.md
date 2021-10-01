@@ -9,7 +9,7 @@
 3. Capire come selezionare i dati in base a parametri inseriti dall'utente
 4. Migliorare l'interfaccia grafica
 5. Imparare la sintassi per l'ui
-6. 
+6. Fixare lo split per il path al csv [V]
 
 
 ***
