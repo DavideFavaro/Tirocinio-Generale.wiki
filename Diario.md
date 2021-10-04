@@ -4,8 +4,8 @@
 
 
 **Tasks**:
-1. Inizio lavoro sull'interfaccia grafica
-2. Imparare a gestire gli eventi
+1. Implementare la selezione degli elementi da scaricare in base alle caratteristiche
+2. Implementare la rappresentazione dei poligoni
 3. Capire come selezionare i dati in base a parametri inseriti dall'utente
 4. Migliorare l'interfaccia grafica
 5. Imparare la sintassi per l'ui
