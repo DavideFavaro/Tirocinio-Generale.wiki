@@ -1,3 +1,20 @@
+## 04/10/2021 In Presenza
+
+**Orario**: 8:40 - 13:15
+
+
+**Tasks**:
+1. Inizio lavoro sull'interfaccia grafica
+2. Imparare a gestire gli eventi
+3. Capire come selezionare i dati in base a parametri inseriti dall'utente
+4. Migliorare l'interfaccia grafica
+5. Imparare la sintassi per l'ui
+6. Tentare di fixare l'app
+
+
+***
+
+
 ## 01/10/2021 In Presenza
 
 **Orario**: 8:40 - 13:15
