@@ -1,3 +1,20 @@
+## 05/10/2021 In Presenza
+
+**Orario**: 8:40 - 13:15
+
+
+**Tasks**:
+1. Implementare la selezione degli elementi da scaricare in base alle caratteristiche
+2. Implementare la rappresentazione dei poligoni
+3. Risolvere il problema nella lettura dei poligoni GML
+4. Implementare il download automatico dei file
+5. Aggiungere al df le info sulla data di download data dell'ultima modifica 
+6. Aggiungere al df la colonna sulla disponibilità dei prodotti
+
+
+***
+
+
 ## 04/10/2021 In Presenza
 
 **Orario**: 8:40 - 13:15
