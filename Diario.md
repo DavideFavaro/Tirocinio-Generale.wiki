@@ -7,7 +7,7 @@
 1. Implementare la selezione degli elementi da scaricare in base alle caratteristiche
 2. Implementare la rappresentazione dei poligoni
 3. Risolvere il problema nella lettura dei poligoni GML
-4. Implementare la trasformazione dei dati in gmlfootprint
+4. Implementare la trasformazione dei dati in gmlfootprint [V]
 5. Aggiungere al df le info sulla data di download data dell'ultima modifica 
 6. Aggiungere al df la colonna sulla disponibilità dei prodotti
 
