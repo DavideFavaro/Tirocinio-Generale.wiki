@@ -7,7 +7,7 @@
 1. Implementare la selezione degli elementi da scaricare in base alle caratteristiche
 2. Aggiungere al df le info sullo stato del prodotto [V] 
 3. Aggiungere al df la colonna sulla disponibilità dei prodotti [V]
-4. Cercare modi di rappresenare i dati GML in forma di grafo
+4. Tentare di implementare la creazione del df per colonne invece che per righe
 5. Tentare una prima implementazione del download auomatico dei dati
 6. Modificare il download dei prodotti in modo che riporti nei dati xml che prodotto è stato caricato
 
