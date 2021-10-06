@@ -1,3 +1,20 @@
+## 06/10/2021 Smart
+
+**Orario**: 9:00 - 12:15, 
+
+
+**Tasks**:
+1. Implementare la selezione degli elementi da scaricare in base alle caratteristiche
+2. Aggiungere al df le info sullo stato del prodotto 
+3. Aggiungere al df la colonna sulla disponibilità dei prodotti
+4. Cercare modi di rappresenare i dati GML in forma di grafo
+5. Tentare una prima implementazione del download auomatico dei dati
+6. Modificare il download dei prodotti in modo che riporti nei dati xml che prodotto è stato caricato
+
+
+***
+
+
 ## 05/10/2021 In Presenza
 
 **Orario**: 8:40 - 13:15
@@ -8,7 +25,7 @@
 2. Implementare la rappresentazione dei poligoni [V]
 3. Risolvere il problema nella lettura dei poligoni GML [V]
 4. Implementare la trasformazione dei dati in gmlfootprint [V]
-5. Aggiungere al df le info sulla data di download data dell'ultima modifica 
+5. Aggiungere al df le info sulla data di download data e dell'ultima modifica 
 6. Aggiungere al df la colonna sulla disponibilità dei prodotti
 
 
