@@ -1,11 +1,11 @@
 ## 07/10/2021 Smart
 
-**Orario**: 8:40 - 12:15,
+**Orario**: 8:40 - 12:15, 13:00 -
 
 
 **Tasks**:
 1. Implementare la selezione degli elementi da scaricare in base alle caratteristiche
-2. Tentare di implementare la creazione del df per colonne invece che per righe
+2. Tentare di implementare la creazione del df per colonne invece che per righe [V]
 3. Tentare una prima implementazione del download auomatico dei dati
 4. Modificare il download dei prodotti in modo che riporti nei dati xml che prodotto è stato scaricato
 5. Implementare il controllo sui descrittori xml già presenti
