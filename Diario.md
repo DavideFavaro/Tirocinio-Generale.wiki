@@ -7,7 +7,7 @@
 1. Implementare la selezione degli elementi da scaricare in base alle caratteristiche
 2. Tentare una prima implementazione del download automatico dei dati
 3. Modificare il download dei prodotti in modo che riporti nei dati xml che prodotto è stato scaricato
-4. Testare il funzionamento dei controlli sui nuovi dati scaricati
+4. Testare il funzionamento dei controlli sui nuovi dati scaricati [V]
 5. Controllare il download dei dati e la creazione del df
 6. Controlli preliminari per i dati da stazioni a terra
 
