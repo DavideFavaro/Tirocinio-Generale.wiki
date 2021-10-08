@@ -1,3 +1,20 @@
+## 08/10/2021 In Presenza
+
+**Orario**: 8:40 - 13:15
+
+
+**Tasks**:
+1. Implementare la selezione degli elementi da scaricare in base alle caratteristiche
+2. Tentare una prima implementazione del download automatico dei dati
+3. Modificare il download dei prodotti in modo che riporti nei dati xml che prodotto è stato scaricato
+4. Testare il funzionamento dei controlli sui nuovi dati scaricati
+5. Controllare il download dei dati e la creazione del df
+6. Controlli preliminari per i dati da stazioni a terra
+
+
+***
+
+
 ## 07/10/2021 Smart
 
 **Orario**: 8:40 - 12:15, 13:00 - 15:25
@@ -6,7 +23,7 @@
 **Tasks**:
 1. Implementare la selezione degli elementi da scaricare in base alle caratteristiche
 2. Tentare di implementare la creazione del df per colonne invece che per righe [V]
-3. Tentare una prima implementazione del download auomatico dei dati
+3. Tentare una prima implementazione del download automatico dei dati
 4. Modificare il download dei prodotti in modo che riporti nei dati xml che prodotto è stato scaricato
 5. Implementare il controllo sui descrittori xml già presenti [V]
 6. Implementare il controllo sui descrittori xml di prodotti non più disponibili [V]
@@ -25,7 +42,7 @@
 2. Aggiungere al df le info sullo stato del prodotto [V] 
 3. Aggiungere al df la colonna sulla disponibilità dei prodotti [V]
 4. Tentare di implementare la creazione del df per colonne invece che per righe
-5. Tentare una prima implementazione del download auomatico dei dati
+5. Tentare una prima implementazione del download automatico dei dati
 6. Modificare il download dei prodotti in modo che riporti nei dati xml che prodotto è stato scaricato
 
 
