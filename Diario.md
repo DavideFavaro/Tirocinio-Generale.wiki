@@ -1,3 +1,20 @@
+## 11/10/2021 Smart
+
+**Orario**: 8:40 - 12:15, 
+
+
+**Tasks**:
+1. Implementare la selezione degli elementi da scaricare in base alle caratteristiche
+2. Tentare una prima implementazione del download automatico dei dati
+3. Modificare il download dei prodotti in modo che riporti nei dati xml che prodotto è stato scaricato
+4. Controlli preliminari per i dati da stazioni a terra
+5. Test download da stazioni a terra
+6. Test creazione di df da dati stazioni a terra
+
+
+***
+
+
 ## 08/10/2021 In Presenza
 
 **Orario**: 8:40 - 13:15
