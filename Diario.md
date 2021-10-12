@@ -1,3 +1,20 @@
+## 12/10/2021 Smart
+
+**Orario**: 8:50 - 12:15,
+
+
+**Tasks**:
+1. Implementare la selezione degli elementi da scaricare in base alle caratteristiche
+2. Tentare una prima implementazione del download automatico dei dati
+3. Modificare il download dei prodotti in modo che riporti nei dati xml che prodotto è stato scaricato
+4. Sistemare e testare il download dei dati sulle stazioni a terra
+5. Implementare il download dei dati raccolti dalle singole stazioni
+6. Implementare la creazione del df contenente i dati delle singole stazioni
+
+
+***
+
+
 ## 11/10/2021 Smart
 
 **Orario**: 8:40 - 12:15, 12:56 - 16:30
@@ -7,9 +24,9 @@
 1. Implementare la selezione degli elementi da scaricare in base alle caratteristiche
 2. Tentare una prima implementazione del download automatico dei dati
 3. Modificare il download dei prodotti in modo che riporti nei dati xml che prodotto è stato scaricato
-4. Controlli preliminari per i dati da stazioni a terra
-5. Test download da stazioni a terra
-6. Test creazione di df da dati stazioni a terra
+4. Controlli preliminari per i dati da stazioni a terra [V]
+5. Test download da stazioni a terra [V]
+6. Test creazione di df da dati stazioni a terra [V]
 
 
 ***
