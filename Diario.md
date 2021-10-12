@@ -5,9 +5,9 @@
 
 **Tasks**:
 1. Sistemare e testare il download dei dati sulle stazioni a terra [V]
-2. Implementare il download dei dati raccolti dalle singole stazioni
+2. Implementare il download dei dati raccolti dalle singole stazioni [V]
 3. Implementare la creazione del df contenente i dati delle singole stazioni
-4. Sistemare la sintassi per le singole stazioni
+4. Sistemare la sintassi per le singole stazioni [V]
 5. Testare la sintassi su varie stazioni
 6. Testare il parsing automtico di tutte le singole stazioni
 
