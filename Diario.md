@@ -1,3 +1,20 @@
+## 13/10/2021 In presenza
+
+**Orario**: 9:15 - 13:15
+
+
+**Tasks**:
+1. Implementare la creazione del df contenente i dati delle singole stazioni
+2. Ottimizzare il download dei dati delle stazioni
+3. Testare l'implementazione del download dei dati delle stazioni con buffer
+4. Testare l'implementazione del download dei dati delle stazioni con file
+5. Capire come fixare la creazione del dizionario
+6. Capire come gestire i caratteri problematici
+
+
+***
+
+
 ## 12/10/2021 Smart
 
 **Orario**: 8:50 - 12:15, 12:50 - 16:38
