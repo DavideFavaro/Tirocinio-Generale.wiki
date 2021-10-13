@@ -4,11 +4,11 @@
 
 
 **Tasks**:
-1. Implementare la creazione del df contenente i dati delle singole stazioni
-2. Ottimizzare il download dei dati delle stazioni
+1. Implementare la creazione del df contenente i dati delle singole stazioni [V]
+2. Ottimizzare il download dei dati delle stazioni 
 3. Testare l'implementazione del download dei dati delle stazioni con buffer
 4. Testare l'implementazione del download dei dati delle stazioni con file
-5. Capire come fixare la creazione del dizionario
+5. Capire come fixare la creazione del dizionario [V]
 6. Capire come gestire i caratteri problematici
 
 
