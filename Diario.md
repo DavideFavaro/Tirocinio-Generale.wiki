@@ -9,7 +9,7 @@
 3. Controllare la rappresentazione dei dati per le altre regioni
 4. Creare/adattare le sintassi per le altre regioni
 5. Implementare il download dei dati del Trentino
-6. Testare un'implementazione che non salvi i CSV nella memoria
+6. Testare un'implementazione che non salvi i CSV nella memoria [V]
 
 ***
 
