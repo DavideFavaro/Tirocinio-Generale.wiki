@@ -1,3 +1,19 @@
+## 15/10/2021 Smart
+
+**Orario**: 8:40 - 13:15
+
+
+**Tasks**: 
+1. Ottimizzare il download dei dati delle stazioni 
+2. Testare l'implementazione del download dei dati delle stazioni con buffer
+3. Testare l'implementazione del download dei dati delle stazioni con file 
+4. Capire come gestire i caratteri problematici
+5. Controllare la rappresentazione dei dati per le altre regioni
+6. Creare/adattare le sintassi per le altre regioni
+
+***
+
+
 ## 14/10/2021 Smart
 
 **Orario**: 8:40 - 12:15, 13:00 - 17:50
