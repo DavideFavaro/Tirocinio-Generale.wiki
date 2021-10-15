@@ -5,11 +5,11 @@
 
 **Tasks**: 
 1. Ottimizzare il download dei dati delle stazioni 
-2. Testare l'implementazione del download dei dati delle stazioni con buffer
-3. Testare l'implementazione del download dei dati delle stazioni con file 
-4. Capire come gestire i caratteri problematici
-5. Controllare la rappresentazione dei dati per le altre regioni
-6. Creare/adattare le sintassi per le altre regioni
+2. Capire come gestire i caratteri problematici
+3. Controllare la rappresentazione dei dati per le altre regioni
+4. Creare/adattare le sintassi per le altre regioni
+5. Implementare il download dei dati del Trentino
+6. Testare un'implementazione che non salvi i CSV nella memoria
 
 ***
 
