@@ -1,10 +1,10 @@
 ## 18/10/2021 Smart
 
-**Orario**: 9:00 - 12:15, 13:10 -
+**Orario**: 9:00 - 12:15, 13:10 - 17:00
 
 
 **Tasks**: 
-1. Implementare il download dei dati del Friuli  
+1. Implementare il download dei dati del Friuli [V]
 2. Implementare il download dei dati dell'Emilia Romagna
 3. Trovare una soluzione ai caratteri problematici
 4. Tentare di creare un'interfaccia comune ai download dei dati regionali
