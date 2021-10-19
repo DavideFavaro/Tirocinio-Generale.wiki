@@ -4,12 +4,12 @@
 
 
 **Tasks**: 
-1. Implementare il download dei dati dell'Emilia Romagna
+1. Implementare il download dei dati dell'Emilia Romagna [X]
 2. Trovare una soluzione ai caratteri problematici
 3. Tentare di creare un'interfaccia comune ai download dei dati regionali
 4. Ottimizzare le funzioni per i dati regionali
 5. Tentare l'implementazione del download di dati satellitari da altre fonti
-6. Creare il file di testo con le colonne dei df
+6. Creare il file di testo con le colonne dei df [V]
 
 ***
 
