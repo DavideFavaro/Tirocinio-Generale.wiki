@@ -5,11 +5,11 @@
 
 **Tasks**: 
 1. Sistemare il download dei dati del Trentino
-2. Tentare di creare un'interfaccia comune ai download dei dati regionali
-3. Tentare l'implementazione del download di dati satellitari da altre fonti
-4. Trovare una soluzione ai caratteri problematici 
-5. Ottimizzare le funzioni per i dati regionali
-6. 
+2. Sistemare il parser dei dati del Trentino
+3. Tentare di creare un'interfaccia comune ai download dei dati regionali
+4. Tentare l'implementazione del download di dati satellitari da altre fonti
+5. Trovare una soluzione ai caratteri problematici 
+6. Ottimizzare le funzioni per i dati regionali 
 
 ***
 
