@@ -1,3 +1,19 @@
+## 20/10/2021 In Presenza
+
+**Orario**: 8:40 - 13:15
+
+
+**Tasks**: 
+1. Sistemare il download dei dati del Trentino
+2. Tentare di creare un'interfaccia comune ai download dei dati regionali
+3. Tentare l'implementazione del download di dati satellitari da altre fonti
+4. Trovare una soluzione ai caratteri problematici 
+5. Ottimizzare le funzioni per i dati regionali
+6. 
+
+***
+
+
 ## 19/10/2021 In Presenza
 
 **Orario**: 8:40 - 13:15
@@ -10,6 +26,7 @@
 4. Ottimizzare le funzioni per i dati regionali
 5. Tentare l'implementazione del download di dati satellitari da altre fonti
 6. Creare il file di testo con le colonne dei df [V]
+
 
 ***
 
@@ -26,6 +43,7 @@
 4. Tentare di creare un'interfaccia comune ai download dei dati regionali
 5. Ottimizzare le funzioni per i dati regionali
 6. Tentare l'implementazione del download di dati satellitari da altre fonti
+
 
 ***
 
@@ -44,6 +62,7 @@
 5. Implementare il download dei dati del Trentino
 6. Testare un'implementazione che non salvi i CSV nella memoria [V]
 
+
 ***
 
 
@@ -59,6 +78,7 @@
 4. Capire come gestire i caratteri problematici
 5. Controllare la rappresentazione dei dati per le altre regioni
 6. Creare/adattare le sintassi per le altre regioni
+
 
 ***
 
