@@ -1,3 +1,20 @@
+## 20/10/2021 Smart
+
+**Orario**: 9:00 - 12:15, 
+
+
+**Tasks**: 
+1. Sistemare il download dei dati del Trentino
+2. Sistemare il parser dei dati del Trentino
+3. Tentare di creare un'interfaccia comune ai download dei dati regionali
+4. Tentare l'implementazione del download di dati satellitari da altre fonti
+5. Trovare una soluzione ai caratteri problematici 
+6. Ottimizzare le funzioni per i dati regionali 
+
+
+***
+
+
 ## 20/10/2021 In Presenza
 
 **Orario**: 8:40 - 13:15
@@ -10,6 +27,7 @@
 4. Tentare l'implementazione del download di dati satellitari da altre fonti
 5. Trovare una soluzione ai caratteri problematici 
 6. Ottimizzare le funzioni per i dati regionali 
+
 
 ***
 
