@@ -1,4 +1,21 @@
-## 20/10/2021 Smart
+## 21/10/2021 Smart
+
+**Orario**: 9:00 - 12:15, 13:10 - 17:40
+
+
+**Tasks**: 
+1. Creare un'interfaccia comune ai download dei dati regionali
+2. Sistemare i download dei dati delle varie regioni in modo da semplificare la trasformazione in formato comune
+3. Tentare un'implementazione dei download senza parsing con EzXML
+4. Ottimizzare le funzioni per i dati regionali 
+5. Trovare una soluzione ai caratteri problematici 
+6. 
+
+
+***
+
+
+## 21/10/2021 Smart
 
 **Orario**: 9:00 - 12:15, 13:10 - 17:40
 
