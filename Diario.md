@@ -1,15 +1,15 @@
-## 21/10/2021 Smart
+## 22/10/2021 In presenza
 
-**Orario**: 9:00 - 12:15, 13:10 - 17:40
+**Orario**: 8:50 - 13:15
 
 
 **Tasks**: 
 1. Creare un'interfaccia comune ai download dei dati regionali
 2. Sistemare i download dei dati delle varie regioni in modo da semplificare la trasformazione in formato comune
-3. Tentare un'implementazione dei download senza parsing con EzXML
-4. Ottimizzare le funzioni per i dati regionali 
-5. Trovare una soluzione ai caratteri problematici 
-6. 
+3. Inserire le colonne relative alla quota delle misurazioni
+4. Tentare un'implementazione dei download senza parsing con EzXML
+5. Ottimizzare le funzioni per i dati regionali 
+6. Trovare una soluzione ai caratteri problematici 
 
 
 ***
