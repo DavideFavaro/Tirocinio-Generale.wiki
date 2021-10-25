@@ -1,3 +1,20 @@
+## 23/10/2021 Smart
+
+**Orario**: 9:00 - 12:15, 
+
+
+**Tasks**: 
+1. Sistemare il download dei dati
+2. Testare la creazione dei df standard
+3. Tentare un'implementazione dei download senza parsing con EzXML
+4. Ottimizzare le funzioni per i dati regionali 
+5. Trovare una soluzione ai caratteri problematici 
+6. 
+
+
+***
+
+
 ## 22/10/2021 In presenza
 
 **Orario**: 8:50 - 13:15
