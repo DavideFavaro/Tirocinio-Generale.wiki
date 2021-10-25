@@ -6,10 +6,10 @@
 **Tasks**: 
 1. Sistemare il download dei dati [V]
 2. Testare la creazione dei df standard [V]
-3. Tentare un'implementazione dei download senza parsing con EzXML
+3. Tentare un'implementazione dei download senza parsing con EzXML [V]
 4. Controllare la documentazione per l'implementazione del rumore 
 5. Ottimizzare le funzioni per i dati regionali 
-6. Trovare una soluzione ai caratteri problematici 
+6. Trovare una soluzione ai caratteri problematici [V]
 
 
 ***
