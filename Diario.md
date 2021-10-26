@@ -1,4 +1,21 @@
-## 23/10/2021 Smart
+## 26/10/2021 In Presenza
+
+**Orario**: 8:40 - 13:15
+
+
+**Tasks**: 
+1. Tentare di implemetare la creazione degli uuid
+2. Inserire i dati mancanti nei dataframe
+3. Aggiungere la colonna con la frequenza di misurazione
+4. Controllare come applicare il pacchetto Parquet.jl
+5. Risolvere il problema degli include
+6. Ottimizzare le funzioni per i dati regionali 
+
+
+***
+
+
+## 25/10/2021 Smart
 
 **Orario**: 9:00 - 12:15, 12:50 - 18:00
 
