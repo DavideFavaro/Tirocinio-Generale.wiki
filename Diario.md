@@ -1,3 +1,20 @@
+## 27/10/2021 In Presenza
+
+**Orario**: 8:40 - 13:15
+
+
+**Tasks**: 
+1. Tentare di implemetare la creazione degli uuid
+2. Popolare le colonne delle frequenze
+3. Controllare come applicare il pacchetto Parquet.jl
+4. Testare il funzionamento della creazione dei df standard
+5. Ottimizzare le funzioni per i dati regionali
+6.  
+
+
+***
+
+
 ## 26/10/2021 In Presenza
 
 **Orario**: 8:40 - 13:15
@@ -5,10 +22,10 @@
 
 **Tasks**: 
 1. Tentare di implemetare la creazione degli uuid
-2. Inserire i dati mancanti nei dataframe
-3. Aggiungere la colonna con la frequenza di misurazione
+2. Inserire i dati mancanti nei dataframe [V]
+3. Aggiungere la colonna con la frequenza di misurazione [V]
 4. Controllare come applicare il pacchetto Parquet.jl
-5. Risolvere il problema degli include
+5. Risolvere il problema degli include [V]
 6. Ottimizzare le funzioni per i dati regionali 
 
 
