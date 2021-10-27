@@ -4,12 +4,12 @@
 
 
 **Tasks**: 
-1. Tentare di implemetare la creazione degli uuid
-2. Popolare le colonne delle frequenze
-3. Controllare come applicare il pacchetto Parquet.jl
-4. Testare il funzionamento della creazione dei df standard
-5. Ottimizzare le funzioni per i dati regionali
-6.  
+1. Tentare di implemetare la creazione degli uuid [V]
+2. Aggiungere i dicts per la mappatura delle stazioni [V]
+3. Popolare le colonne delle frequenze
+4. Controllare come applicare il pacchetto Parquet.jl
+5. Testare il funzionamento della creazione dei df standard [V]
+6. Ottimizzare le funzioni per i dati regionali
 
 
 ***
