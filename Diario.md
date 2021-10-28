@@ -4,9 +4,9 @@
 
 
 **Tasks**: 
-1. Finire di implementare la creazione degli uuid
-2. Testare la creazione degli uuid
-3. Implementare la creazione della colonna frequenze in tutti i df
+1. Finire di implementare la creazione degli uuid [V]
+2. Testare la creazione degli uuid [V]
+3. Implementare la creazione della colonna frequenze in tutti i df [V]
 4. Popolare le colonne delle frequenze
 5. Controllare come applicare il pacchetto Parquet.jl
 6. Ottimizzare le funzioni per i dati regionali
