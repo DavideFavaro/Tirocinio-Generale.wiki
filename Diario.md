@@ -8,8 +8,8 @@
 2. Controllare la presenza di latitudini e longitudini per Alto Adige e veneto
 3. Popolare le colonne delle frequenze
 4. Controllare come applicare il pacchetto Parquet.jl
-5. Tentare una prima implementazione del controllo dei duplicati 
-6. Ottimizzare le funzioni per i dati regionali
+5. Inserire controllo errori HTTP
+6. Tentare una prima implementazione del controllo dei duplicati 
 
 
 ***
