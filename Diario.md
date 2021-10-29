@@ -1,4 +1,21 @@
-## 28/10/2021 In Presenza
+## 29/10/2021 In Presenza
+
+**Orario**: 8:40 - 13:15
+
+
+**Tasks**: 
+1. Controllare la creazione degli uuid
+2. Controllare la presenza di latitudini e longitudini per Alto Adige e veneto
+3. Popolare le colonne delle frequenze
+4. Controllare come applicare il pacchetto Parquet.jl
+5. Tentare una prima implementazione del controllo dei duplicati 
+6. Ottimizzare le funzioni per i dati regionali
+
+
+***
+
+
+## 28/10/2021 Smart
 
 **Orario**: 9:00 - 12:15, 13:10 - 18:00
 
