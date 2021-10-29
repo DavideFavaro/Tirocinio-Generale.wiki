@@ -4,7 +4,7 @@
 
 
 **Tasks**: 
-1. Controllare la creazione degli uuid
+1. Controllare la creazione degli uuid [V]
 2. Controllare la presenza di latitudini e longitudini per Alto Adige e veneto
 3. Popolare le colonne delle frequenze
 4. Controllare come applicare il pacchetto Parquet.jl
