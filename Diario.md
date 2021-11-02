@@ -1,4 +1,4 @@
-## 29/10/2021 In Presenza
+## 02/11/2021 In Presenza
 
 **Orario**: 8:40 - 13:15
 
