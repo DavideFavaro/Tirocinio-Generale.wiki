@@ -4,6 +4,23 @@
 
 
 **Tasks**: 
+1. Tentare di implementare il calcolo del rumore
+2. 
+3. Trasformare i valori anomali in missing validati
+4. Separare i valori con missing da quelli senza nei df standard [V]
+5. Controllare come applicare il pacchetto Parquet.jl
+6. Tentare una prima implementazione del controllo dei duplicati 
+
+
+***
+
+
+## 29/10/2021 In Presenza
+
+**Orario**: 8:40 - 13:15
+
+
+**Tasks**: 
 1. Controllare la creazione degli uuid [V]
 2. Controllare la presenza di latitudini e longitudini per Alto Adige e veneto [V]
 3. Popolare le colonne delle frequenze
