@@ -5,10 +5,10 @@
 
 **Tasks**: 
 1. Tentare di implementare il calcolo del rumore
-2. 
+2. Implementare le funzioni di perdita
 3. Trasformare i valori anomali in missing validati
-4. Separare i valori con missing da quelli senza nei df standard [V]
-5. Controllare come applicare il pacchetto Parquet.jl
+4. Tentare di automatizzare il mapping delle categorie di terreno
+5. Separare i valori con missing da quelli senza nei df standard [V]
 6. Tentare una prima implementazione del controllo dei duplicati 
 
 
