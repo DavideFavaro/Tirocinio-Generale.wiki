@@ -1,3 +1,20 @@
+## 03/11/2021 In Presenza
+
+**Orario**: 09:00 - 12:15, 
+
+
+**Tasks**: 
+1. Tentare di implementare il calcolo del rumore
+2. Implementare le funzioni di perdita
+3. Trasformare i valori anomali in missing validati
+4. Tentare di automatizzare il mapping delle categorie di terreno
+5. Tentare una prima implementazione del controllo dei duplicati 
+6. 
+
+
+***
+
+
 ## 02/11/2021 In Presenza
 
 **Orario**: 8:40 - 13:15
