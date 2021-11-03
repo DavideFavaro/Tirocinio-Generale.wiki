@@ -7,9 +7,10 @@
 1. Tentare di implementare il calcolo del rumore
 2. Implementare le funzioni di perdita
 3. Trasformare i valori anomali in missing validati
-4. Tentare di automatizzare il mapping delle categorie di terreno
+4. Controllare come implementare la creazione della griglia
 5. Tentare una prima implementazione del controllo dei duplicati 
-6. 
+6. Tentare di automatizzare il mapping delle categorie di terreno
+
 
 
 ***
