@@ -29,6 +29,9 @@
 6. Tentare una prima implementazione del controllo dei duplicati
 
 
+***
+
+
 ## 03/11/2021 In Presenza
 
 **Orario**: 09:00 - 12:15, 13:10 - 17:00
