@@ -1,3 +1,20 @@
+## 05/11/2021 In Presenza
+
+**Orario**: 08:40 - 13:15
+
+
+**Tasks**: 
+1. Tentare di implementare il calcolo del rumore
+2. Implementare le funzioni di perdita
+3. implementare sotto-funzioni
+4. Controllare le funzioni già implementate
+5. Trasformare i valori anomali in missing validati 
+6. Tentare una prima implementazione del controllo dei duplicati
+
+
+***
+
+
 ## 04/11/2021 In Presenza
 
 **Orario**: 09:00 - 12:15, 13:10 - 18:30
@@ -6,10 +23,10 @@
 **Tasks**: 
 1. Tentare di implementare il calcolo del rumore
 2. Implementare le funzioni di perdita
-3. Trasformare i valori anomali in missing validati
-4. Tentare una prima implementazione del controllo dei duplicati
-5.  
-6. 
+3. implementare sotto-funzioni
+4. Controllare come funziona Fortran [V]
+5. Trasformare i valori anomali in missing validati 
+6. Tentare una prima implementazione del controllo dei duplicati
 
 
 ## 03/11/2021 In Presenza
