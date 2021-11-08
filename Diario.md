@@ -8,7 +8,7 @@
 2. Controllare le funzioni già implementate
 3. Capire come utilizzare le funzioni implementate
 4. Capire come plottare griglie, GeoRegions, ecc [V]
-5. Capire se è possibile ottenere la GeoRegion del Veneto a partire dalla AOI usata per il download dei dati satellitari
+5. Capire se è possibile ottenere la GeoRegion del Veneto a partire dalla AOI usata per il download dei dati satellitari [V]
 6. Implementare la creazione della regione di impatto del suono a partire dalla GeoRegion del Veneto 
 
 
