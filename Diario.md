@@ -1,12 +1,29 @@
+## 08/11/2021 Smart
+
+**Orario**: 09:00 - 12:15
+
+
+**Tasks**: 
+1. Tentare di implementare il calcolo del rumore
+2. Controllare le funzioni già implementate
+3. Capire come utilizzare le funzioni implementate
+4. Trasformare i valori anomali in missing validati 
+5. Tentare una prima implementazione del controllo dei duplicati
+6. 
+
+
+***
+
+
 ## 05/11/2021 In Presenza
 
 **Orario**: 08:40 - 13:15
 
 
 **Tasks**: 
-1. Tentare di implementare il calcolo del rumore
+1. Tentare di implementare il calcolo del rumore [V]
 2. Implementare le funzioni di perdita
-3. implementare sotto-funzioni
+3. implementare sotto-funzioni [V]
 4. Controllare le funzioni già implementate
 5. Trasformare i valori anomali in missing validati 
 6. Tentare una prima implementazione del controllo dei duplicati
@@ -15,7 +32,7 @@
 ***
 
 
-## 04/11/2021 In Presenza
+## 04/11/2021 Smart
 
 **Orario**: 09:00 - 12:15, 13:10 - 18:30
 
@@ -32,7 +49,7 @@
 ***
 
 
-## 03/11/2021 In Presenza
+## 03/11/2021 Smart
 
 **Orario**: 09:00 - 12:15, 13:10 - 17:00
 
