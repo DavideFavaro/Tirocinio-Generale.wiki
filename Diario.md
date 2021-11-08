@@ -7,9 +7,9 @@
 1. Tentare di implementare il calcolo del rumore
 2. Controllare le funzioni già implementate
 3. Capire come utilizzare le funzioni implementate
-4. Trasformare i valori anomali in missing validati 
-5. Tentare una prima implementazione del controllo dei duplicati
-6. 
+4. Capire come plottare griglie, GeoRegions, ecc
+5. Capire se è possibile ottenere la GeoRegion del Veneto a partire dalla AOI usata per il download dei dati satellitari
+6. Implementare la creazione della regione di impatto del suono a partire dalla GeoRegion del Veneto 
 
 
 ***
