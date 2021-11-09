@@ -1,3 +1,20 @@
+## 09/11/2021 In presenza
+
+**Orario**: 08:40 - 12:15
+
+
+**Tasks**: 
+1. Tentare di implementare il calcolo del rumore
+2. Controllare le funzioni già implementate
+3. Capire come utilizzare le funzioni implementate
+4. Capire come creare come effettuare plot corretti
+5. Capire come creare i  profili per la funzione di calcolo del rumore
+6. Implementare la creazione della regione di impatto del suono a partire dalla GeoRegion del Veneto 
+
+
+***
+
+
 ## 08/11/2021 Smart
 
 **Orario**: 09:00 - 12:15, 13:20 - 16:30
