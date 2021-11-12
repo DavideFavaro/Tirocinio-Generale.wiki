@@ -1,6 +1,23 @@
+## 12/11/2021 In presenza
+
+**Orario**: 08:50 - 13:15
+
+
+**Tasks**: 
+1. Tentare di implementare il calcolo del rumore
+2. Controllare le funzioni già implementate
+3. Capire come creare i  profili per la funzione di calcolo del rumore
+4. Determinare l'area d'effetto sul DTM a partire dalla fonte e dall'intensità
+5. Creare la funzioni per determinare le linee dei profili
+6. Implementare la creazione della regione di impatto del suono a partire dalla GeoRegion del Veneto 
+
+
+***
+
+
 ## 11/11/2021 In presenza
 
-**Orario**: 08:40 - 12:15
+**Orario**: 08:40 - 13:15
 
 
 **Tasks**: 
@@ -17,7 +34,7 @@
 
 ## 10/11/2021 In presenza
 
-**Orario**: 08:40 - 12:15
+**Orario**: 08:40 - 13:15
 
 
 **Tasks**: 
