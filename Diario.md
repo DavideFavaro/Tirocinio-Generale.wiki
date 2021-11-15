@@ -6,9 +6,9 @@
 **Tasks**: 
 1. Tentare di implementare il calcolo del rumore
 2. Controllare le funzioni già implementate
-3. Capire come creare i  profili per la funzione di calcolo del rumore
-4. Determinare l'area d'effetto sul DTM a partire dalla fonte e dall'intensità
-5. Creare la funzioni per determinare le linee dei profili
+3. Capire come creare i  profili per la funzione di calcolo del rumore [V]
+4. Determinare l'area d'effetto sul DTM a partire dalla fonte e dall'intensità [V]
+5. Creare la funzioni per determinare le linee dei profili [V]
 6. Implementare la creazione della regione di impatto del suono a partire dalla GeoRegion del Veneto 
 
 
