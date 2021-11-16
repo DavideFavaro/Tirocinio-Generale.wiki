@@ -6,9 +6,9 @@
 **Tasks**: 
 1. Implementare i controlli per i dati duplicati nelle stazioni a terra
 2. Testare il funzionamento delle funzioni per il calcolo del rumore
-3. Sostituire i valori fuori dominio con missing validati nei dati a terra
-4.
-5.
+3. Controllare le funzioni già implementate
+4. Sistemare `minmax`
+5. Provare a migliorare il calcolo dei profili
 6. 
 
 
