@@ -1,15 +1,15 @@
 ## 16/11/2021 In presenza
 
-**Orario**: 09:00 - 12:15, 13:00 -
+**Orario**: 09:00 - 12:15, 13:00 - 16:30
 
 
 **Tasks**: 
-1. Implementare i controlli per i dati duplicati nelle stazioni a terra
+1. Implementare i controlli per i dati duplicati nelle stazioni a terra [V]
 2. Testare il funzionamento delle funzioni per il calcolo del rumore
-3. Controllare le funzioni già implementate
-4. Sistemare i problemi vari
-5. Provare a migliorare il calcolo dei profili
-6. 
+3. Testare la creazione dei profili [V]
+4. Controllare le funzioni già implementate
+5. Sistemare i problemi vari
+6. Provare a migliorare il calcolo dei profili 
 
 
 ***
