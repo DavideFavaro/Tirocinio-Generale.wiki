@@ -7,7 +7,7 @@
 1. Implementare i controlli per i dati duplicati nelle stazioni a terra
 2. Testare il funzionamento delle funzioni per il calcolo del rumore
 3. Controllare le funzioni già implementate
-4. Sistemare `minmax` [V]
+4. Sistemare i problemi vari
 5. Provare a migliorare il calcolo dei profili
 6. 
 
