@@ -1,3 +1,20 @@
+## 16/11/2021 In presenza
+
+**Orario**: 09:00 - 12:15,
+
+
+**Tasks**: 
+1. Implementare i controlli per i dati duplicati nelle stazioni a terra
+2. Testare il funzionamento delle funzioni per il calcolo del rumore
+3. Sostituire i valori fuori dominio con missing validati nei dati a terra
+4.
+5.
+6. 
+
+
+***
+
+
 ## 15/11/2021 In presenza
 
 **Orario**: 09:00 - 12:15, 13:30 - 15:30
