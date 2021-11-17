@@ -7,7 +7,7 @@
 1. Testare il funzionamento delle funzioni per il calcolo del rumore
 2. Controllare le funzioni già implementate
 3. Sistemare i problemi vari
-4. Provare a migliorare il calcolo dei profili 
+4. Provare a migliorare il calcolo dei profili [V]
 5. 
 6.
 
