@@ -4,6 +4,23 @@
 
 
 **Tasks**: 
+1. Testare il funzionamento delle funzioni per il calcolo del rumore
+2. Controllare le funzioni già implementate
+3. Sistemare i problemi vari
+4. Provare a migliorare il calcolo dei profili 
+5. 
+6.
+
+
+***
+
+
+## 16/11/2021 In presenza
+
+**Orario**: 09:00 - 12:15, 13:00 - 16:30
+
+
+**Tasks**: 
 1. Implementare i controlli per i dati duplicati nelle stazioni a terra [V]
 2. Testare il funzionamento delle funzioni per il calcolo del rumore
 3. Testare la creazione dei profili [V]
