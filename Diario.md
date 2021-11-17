@@ -1,6 +1,6 @@
 ## 16/11/2021 In presenza
 
-**Orario**: 09:00 - 12:15, 13:00 - 16:30
+**Orario**: 08:40 - 13:15
 
 
 **Tasks**: 
@@ -8,14 +8,14 @@
 2. Controllare le funzioni già implementate
 3. Sistemare i problemi vari
 4. Provare a migliorare il calcolo dei profili [V]
-5. 
+5. Testare i miglioramenti al calcolo dei profili [V]
 6.
 
 
 ***
 
 
-## 16/11/2021 In presenza
+## 16/11/2021 Smart
 
 **Orario**: 09:00 - 12:15, 13:00 - 16:30
 
@@ -32,7 +32,7 @@
 ***
 
 
-## 15/11/2021 In presenza
+## 15/11/2021 Smart
 
 **Orario**: 09:00 - 12:15, 13:30 - 15:30
 
