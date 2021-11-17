@@ -6,10 +6,10 @@
 **Tasks**: 
 1. Testare il funzionamento delle funzioni per il calcolo del rumore
 2. Controllare le funzioni già implementate
-3. Sistemare i problemi vari
+3. Sistemare i problemi nelle funzioni che portano a errori [V]
 4. Provare a migliorare il calcolo dei profili [V]
 5. Testare i miglioramenti al calcolo dei profili [V]
-6.
+6. Sistemare i problemi con i calcoli e i valori di ritorno
 
 
 ***
