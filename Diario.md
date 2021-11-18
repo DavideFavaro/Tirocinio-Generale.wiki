@@ -6,10 +6,10 @@
 **Tasks**: 
 1. Testare il funzionamento delle funzioni per il calcolo del rumore
 2. Controllare le funzioni già implementate
-3. Sistemare i problemi con i calcoli e i valori di ritorno
+3. Sistemare i problemi con i calcoli e i valori di ritorno [V]
 4. Controllare gli script python
-5. 
-6. 
+5. Controllare la documentazione trovata
+6. Controllare le funzioni ausiliarie [V]
 
 
 ## 17/11/2021 In presenza
