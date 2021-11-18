@@ -1,4 +1,18 @@
-## 16/11/2021 In presenza
+## 18/11/2021 In presenza
+
+**Orario**: 08:40 - 13:15
+
+
+**Tasks**: 
+1. Testare il funzionamento delle funzioni per il calcolo del rumore
+2. Controllare le funzioni già implementate
+3. Sistemare i problemi con i calcoli e i valori di ritorno
+4. Controllare gli script python
+5. 
+6. 
+
+
+## 17/11/2021 In presenza
 
 **Orario**: 08:40 - 13:15
 
