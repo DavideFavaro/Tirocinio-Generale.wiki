@@ -1,3 +1,17 @@
+## 19/11/2021 In presenza
+
+**Orario**: 08:40 - 13:15
+
+
+**Tasks**: 
+1. Testare il funzionamento delle funzioni per il calcolo del rumore
+2. Implementare il salvataggio della matrice delle attenuazioni come tiff
+3. Tentare di implementare il calcolo della riduzione per ogni cella
+4. Controllare gli script python
+5. Controllare la documentazione trovata
+6. Implementare il controllo dei valori dell'attenuazione duplicati
+
+
 ## 18/11/2021 In presenza
 
 **Orario**: 08:40 - 13:15
