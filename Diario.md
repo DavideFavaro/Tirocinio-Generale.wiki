@@ -1,4 +1,4 @@
-## 19/11/2021 In presenza
+## 22/11/2021 In presenza
 
 **Orario**: 08:40 - 13:15
 
