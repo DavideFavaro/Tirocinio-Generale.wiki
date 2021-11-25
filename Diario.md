@@ -1,3 +1,20 @@
+## 25/11/2021 Smart
+
+**Orario**: 09:00 - 12:15, 
+
+
+**Tasks**: 
+1. Implementare le modifiche a DAF
+2. Completare il porting delle varie `Do...` functions
+3. Completare il porting di Lake
+4. 
+5. 
+6. 
+
+
+***
+
+
 ## 24/11/2021 Smart
 
 **Orario**: 08:40 - 13:15
@@ -5,11 +22,11 @@
 
 **Tasks**: 
 1. Implementare il salvataggio della matrice delle attenuazioni come tiff
-2. Tentare di implementare il calcolo della riduzione per ogni cella
+2. Tentare di implementare il calcolo della riduzione per ogni cella[V]
 3. Controllare gli script python
 4. Implementare il controllo dei valori dell'attenuazione duplicati
 5. Completare il porting di Lake
-6. completare il porting di DAF
+6. completare il porting di DAF[V]
 
 
 ***
