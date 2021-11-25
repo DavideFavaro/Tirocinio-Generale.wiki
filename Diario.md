@@ -1,15 +1,15 @@
 ## 25/11/2021 Smart
 
-**Orario**: 09:00 - 12:15, 12:50 -
+**Orario**: 09:00 - 12:15, 12:50 - 15:00
 
 
 **Tasks**: 
 1. Implementare le modifiche a DAF
 2. Completare il porting delle varie `Do...` functions
 3. Completare il porting di Lake
-4. 
-5. 
-6. 
+4. Inizio porting di Lights
+5. Inizio porting di Plumes
+6. Inizio porting di River
 
 
 ***
