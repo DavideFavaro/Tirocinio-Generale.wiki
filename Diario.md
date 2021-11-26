@@ -1,4 +1,4 @@
-## 26/11/2021 Smart
+## 26/11/2021 In Presenza
 
 **Orario**: 8:40 - 13:40
 
@@ -6,7 +6,7 @@
 **Tasks**: 
 1. Implementare le modifiche a DAF
 2. Completare il porting delle varie `Do...` functions
-3. 
+3. Inizio porting Runoff
 4. 
 5. 
 6. 
