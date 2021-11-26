@@ -1,3 +1,19 @@
+## 26/11/2021 Smart
+
+**Orario**: 8:40 - 13:40
+
+
+**Tasks**: 
+1. Implementare le modifiche a DAF
+2. Completare il porting delle varie `Do...` functions
+3. 
+4. 
+5. 
+6. 
+
+***
+
+
 ## 25/11/2021 Smart
 
 **Orario**: 09:00 - 12:15, 12:50 - 15:00
@@ -15,7 +31,7 @@
 ***
 
 
-## 24/11/2021 Smart
+## 24/11/2021 In Presenza
 
 **Orario**: 08:40 - 13:15
 
