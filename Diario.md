@@ -7,7 +7,7 @@
 1. Implementare le modifiche a DAF
 2. Completare il porting delle varie `Do...` functions
 3. Modifiche a DAF
-4. Modiiche a Lake
+4. Modifiche a Lake
 5. Inizio porting Runoff
 6. 
 
