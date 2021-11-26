@@ -6,8 +6,8 @@
 **Tasks**: 
 1. Implementare le modifiche a DAF
 2. Completare il porting delle varie `Do...` functions
-3. Inizio porting Runoff
-4. 
+3. Modifiche a DAF
+4. Inizio porting Runoff
 5. 
 6. 
 
