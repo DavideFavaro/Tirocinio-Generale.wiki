@@ -5,11 +5,11 @@
 
 **Tasks**: 
 1. Completare il porting delle varie `Do...` functions
-2. 
-3. 
-4. 
-5. 
-6. 
+2. Tentare di implementare le modifiche a DAF
+3. Testare le operazioni
+4. Iniziare il porting di Thermic
+5. Iniziare il porting di Transport
+6. Tentare un'implementazione senza ArchGDAL
 
 
 ***
