@@ -1,3 +1,20 @@
+## 29/11/2021 In Presenza
+
+**Orario**: 8:40 - 13:40
+
+
+**Tasks**: 
+1. Completare il porting delle varie `Do...` functions
+2. 
+3. 
+4. 
+5. 
+6. 
+
+
+***
+
+
 ## 26/11/2021 In Presenza
 
 **Orario**: 8:40 - 13:40
@@ -10,6 +27,7 @@
 4. Modifiche a Lake
 5. Inizio porting Runoff
 6. Inizio porting Sediment
+
 
 ***
 
