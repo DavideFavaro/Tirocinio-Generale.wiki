@@ -1,15 +1,15 @@
 ## 30/11/2021 In Presenza
 
-**Orario**: 9:10 - 12:15, 
+**Orario**: 9:10 - 12:15, 13:20 -
 
 
 **Tasks**: 
 1. Completare il porting delle varie `Do...` functions
-2. Tentare di implementare le modifiche a DAF
-3. Continuare il porting di WNoise
+2. Tentare di implementare le modifiche a DAF [V]
+3. Tentare di implementare le modifche a Plume [V]
 4. Continuare il porting di Thermic
 5. Continuare il porting di Transport
-6. Tentare un'implementazione senza ArchGDAL
+6. Continuare il porting di WNoise
 
 
 ***
