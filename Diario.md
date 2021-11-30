@@ -7,7 +7,7 @@
 1. Completare il porting delle varie `Do...` functions
 2. Tentare di implementare le modifiche a DAF [V]
 3. Tentare di implementare le modifche a Plume [V]
-4. Continuare il porting di Thermic
+4. Continuare il porting di Light
 5. Continuare il porting di Transport
 6. Continuare il porting di WNoise
 
