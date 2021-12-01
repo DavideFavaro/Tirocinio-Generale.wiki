@@ -1,3 +1,20 @@
+## 1/12/2021 In Presenza
+
+**Orario**: 9:10 - 12:15, 13:20 - 17:30
+
+
+**Tasks**: 
+1. Completare il porting delle varie `Do...` functions
+2. 
+3. 
+4. Continuare il porting di Light
+5. Continuare il porting di Transport
+6. Continuare il porting di WNoise
+
+
+***
+
+
 ## 30/11/2021 Smart
 
 **Orario**: 9:10 - 12:15, 13:20 - 17:30
