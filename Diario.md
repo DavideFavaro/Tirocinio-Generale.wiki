@@ -5,7 +5,7 @@
 
 **Tasks**: 
 1. Completare il porting delle varie `Do...` functions
-2. 
+2. Spostare le funzioni ausiliarie comuni in Functions
 3. 
 4. Continuare il porting di Light
 5. Continuare il porting di Transport
