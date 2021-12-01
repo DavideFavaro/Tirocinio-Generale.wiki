@@ -5,8 +5,8 @@
 
 **Tasks**: 
 1. Completare il porting delle varie `Do...` functions
-2. Spostare le funzioni ausiliarie comuni in Functions
-3. 
+2. Spostare le funzioni ausiliarie comuni in Functions [V]
+3. Completare le modifiche a Sediment [V]
 4. Continuare il porting di Light
 5. Continuare il porting di Transport
 6. Continuare il porting di WNoise
