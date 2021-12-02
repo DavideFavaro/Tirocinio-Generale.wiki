@@ -1,12 +1,12 @@
 ## 1/12/2021 In Presenza
 
-**Orario**: 9:20 - 12:15, 13:00 -
+**Orario**: 9:20 - 12:15, 13:00 - 17:10
 
 
 **Tasks**: 
 1. Completare il porting delle varie `Do...` functions
-2. 
-3. 
+2. Modifiche al calcolo della viewshed
+3. Modifiche alla creazione della matrice delle attenuazioni
 4. Continuare il porting di Light
 5. Continuare il porting di Transport
 6. Continuare il porting di WNoise
