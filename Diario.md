@@ -1,7 +1,6 @@
 ## 3/12/2021 In Presenza
 
-**Orario**: 9:20 - 12:15, 13:00 - 17:10
-
+**Orario**: 8:40 - 13:40
 
 **Tasks**: 
 1. Completare il porting delle varie `Do...` functions
@@ -15,7 +14,7 @@
 ***
 
 
-## 2/12/2021 In Presenza
+## 2/12/2021 Smart
 
 **Orario**: 9:20 - 12:15, 13:00 - 17:10
 
