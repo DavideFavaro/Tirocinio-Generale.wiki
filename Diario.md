@@ -1,3 +1,19 @@
+## 6/12/2021 In Presenza
+
+**Orario**: 9:20 - 12:15, 
+
+**Tasks**: 
+1. Completare il porting delle varie `Do...` functions
+2. Continuare il porting di River
+3. Continuare il porting di Light
+4. Continuare il porting di Transport
+5. Continuare il porting di WNoise
+6.
+
+
+***
+
+
 ## 3/12/2021 In Presenza
 
 **Orario**: 8:40 - 13:40
