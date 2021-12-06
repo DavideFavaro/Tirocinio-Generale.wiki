@@ -1,6 +1,6 @@
 ## 6/12/2021 In Presenza
 
-**Orario**: 9:20 - 12:15, 
+**Orario**: 9:20 - 12:15, 13:00 -
 
 **Tasks**: 
 1. Completare il porting delle varie `Do...` functions
