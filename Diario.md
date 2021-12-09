@@ -1,6 +1,6 @@
 ## 9/12/2021 Smart
 
-**Orario**: 9:30 - 12:15, 13:00 - 
+**Orario**: 9:30 - 12:15, 13:00 - 16:30
 
 **Tasks**: 
 1. Completare il porting delle varie `Do...` functions
