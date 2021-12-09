@@ -1,14 +1,14 @@
 ## 9/12/2021 Smart
 
-**Orario**: 9:30 - 12:15
+**Orario**: 9:30 - 12:15, 13:00 - 
 
 **Tasks**: 
 1. Completare il porting delle varie `Do...` functions
-2. Continuare il porting di River
+2. Modificare River
 3. Continuare il porting di Transport
 4. Continuare il porting di Runoff
 5. Continuare il porting di WNoise
-6. Revisione funzioni già fatte
+6. Continuare porting NoiseSingleSource
 
 
 ***
