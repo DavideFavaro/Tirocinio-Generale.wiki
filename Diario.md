@@ -7,7 +7,7 @@
 2. Continuare il porting di Transport
 3. Continuare il porting di Runoff
 4. Continuare il porting di WNoise
-5. Continuare porting NoiseSingleSource
+5. Capire come utilizzare GDAL
 6. Creare la funzione per ottenere un singolo profilo [V]
 
 
