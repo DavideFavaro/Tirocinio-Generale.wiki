@@ -8,7 +8,7 @@
 3. Continuare il porting di Runoff
 4. Continuare il porting di WNoise
 5. Continuare porting NoiseSingleSource
-6. 
+6. Creare la funzione per ottenere un singolo profilo [V]
 
 
 ***
