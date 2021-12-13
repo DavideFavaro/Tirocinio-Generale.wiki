@@ -8,7 +8,7 @@
 3. Continuare il porting di Runoff
 4. Continuare il porting di WNoise
 5. Capire come utilizzare GDAL
-6. Laavoro sull'esercizio
+6. Lavoro sull'esercizio
 
 
 ***
