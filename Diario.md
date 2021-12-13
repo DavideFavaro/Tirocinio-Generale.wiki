@@ -1,6 +1,6 @@
 ## 13/12/2021 Smart
 
-**Orario**: 9:20 - 12:15, 13:00
+**Orario**: 9:20 - 12:15, 13:00 - 16:00
 
 **Tasks**: 
 1. Completare il porting delle varie `Do...` functions
@@ -8,7 +8,7 @@
 3. Continuare il porting di Runoff
 4. Continuare il porting di WNoise
 5. Capire come utilizzare GDAL
-6.
+6. Laavoro sull'esercizio
 
 
 ***
