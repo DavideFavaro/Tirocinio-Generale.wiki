@@ -5,8 +5,8 @@
 **Tasks**:
 1. Far riattivare gli account [V]
 2. Completare il porting delle varie `Do...` functions
-3. Continuare il porting di Transport
-4. Continuare il porting di Runoff
+3. Continuare il porting di Runoff
+4. Tentare di eliminare lo StackOverflow error
 5. Continuare il porting di WNoise
 6. Lavoro sull'esercizio
 
