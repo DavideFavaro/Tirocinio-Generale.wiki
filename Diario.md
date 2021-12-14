@@ -1,3 +1,19 @@
+## 14/12/2021 In Presenza
+
+**Orario**: 8:40 - 12:15
+
+**Tasks**:
+1. Far riattivare gli account [V]
+2. Completare il porting delle varie `Do...` functions
+3. Continuare il porting di Transport
+4. Continuare il porting di Runoff
+5. Continuare il porting di WNoise
+6. Lavoro sull'esercizio
+
+
+***
+
+
 ## 13/12/2021 Smart
 
 **Orario**: 9:20 - 12:15, 13:00 - 16:00
