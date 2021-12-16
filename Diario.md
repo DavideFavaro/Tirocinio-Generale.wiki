@@ -1,3 +1,35 @@
+## 16/12/2021 In Presenza
+
+**Orario**: 8:40 - 13:40
+
+**Tasks**:
+1. Testare il funzionamento della creazione della mappa di connettività
+2. Tentare di ottimizzare la creazione della mappa di connettività 
+3. Testare il funzionamento di WhereTheWaterFlows.jl
+4. 
+5.
+6.
+
+
+***
+
+
+## 15/12/2021 In Presenza
+
+**Orario**: 8:40 - 12:15
+
+**Tasks**:
+1. Completare il porting delle varie `Do...` functions
+2. Continuare il porting di Runoff
+3. Testare il funzionamento di WhereTheWaterFlows.jl
+4. Creare la mappa dei bacini con il pacchetto
+5. Creare la mappa di connettività dal dtm 
+6. Lavoro sull'esercizio
+
+
+***
+
+
 ## 14/12/2021 In Presenza
 
 **Orario**: 8:40 - 12:15
