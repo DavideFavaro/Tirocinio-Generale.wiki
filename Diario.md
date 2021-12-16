@@ -3,12 +3,12 @@
 **Orario**: 8:40 - 13:40
 
 **Tasks**:
-1. Testare il funzionamento della creazione della mappa di connettività
-2. Tentare di ottimizzare la creazione della mappa di connettività 
-3. Testare il funzionamento di WhereTheWaterFlows.jl
-4. 
-5.
-6.
+1. Continuare il porting delle funzioni mancanti
+2. Continuare il porting di Runoff
+3. Testare il funzionamento della creazione della mappa di connettività
+4. Tentare di ottimizzare la creazione della mappa di connettività 
+5. Testare il funzionamento di WhereTheWaterFlows.jl
+6. Lavorare sull'esercizio
 
 
 ***
