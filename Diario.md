@@ -1,12 +1,12 @@
 ## 17/12/2021 Smart
 
-**Orario**: 9:20 - 12:15, 13:00 -
+**Orario**: 9:20 - 12:15, 13:00 - 18:00
 
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
-3. Testare il funzionamento della creazione della mappa di connettività
-4. Tentare di ottimizzare la creazione della mappa di connettività 
+3. Testare il funzionamento della creazione della mappa di connettività [V]
+4. Tentare di ottimizzare la creazione della mappa di connettività [V]
 5. Testare il funzionamento di WhereTheWaterFlows.jl
 6. Lavorare sull'esercizio
 
