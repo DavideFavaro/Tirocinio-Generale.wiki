@@ -1,16 +1,18 @@
 ## 20/12/2021 Smart
 
-**Orario**: 9:00 - 12:15,
+**Orario**: 9:00 - 12:15, 13:20 - 17:20
 
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
-3. Tentare di ottimizzare la creazione della mappa di connettività
-4. Testare il funzionamento di WhereTheWaterFlows.jl
-5. Lavorare sull'esercizio
+3. Fare in modo che l'arco aggiunto all'arei di una cella venga aggiunto anche a quello dell'altra cella coinvolta [V]
+4. Tentare di migliorare l'efficienza la creazione della mappa di connettività [V]
+5. Tentare di ridurre le dimensioni del file risultante [V]
+6. Testare il funzionamento di WhereTheWaterFlows
 
 
 ***
+
 
 ## 17/12/2021 Smart
 
