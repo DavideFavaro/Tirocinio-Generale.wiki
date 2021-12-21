@@ -1,3 +1,19 @@
+## 20/12/2021 In Presenza
+
+**Orario**: 8:40 - 13:40
+
+**Tasks**:
+1. Continuare il porting delle funzioni mancanti
+2. Continuare il porting di Runoff
+3. Testare il funzionamento di WhereTheWaterFlows
+4. 
+5. 
+6. Lavorare sull'esercizio
+
+
+***
+
+
 ## 20/12/2021 Smart
 
 **Orario**: 9:00 - 12:15, 13:20 - 17:20
@@ -5,7 +21,7 @@
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
-3. Fare in modo che l'arco aggiunto all'arei di una cella venga aggiunto anche a quello dell'altra cella coinvolta [V]
+3. Fare in modo che l'arco aggiunto all'array di una cella venga aggiunto anche a quello dell'altra cella coinvolta [V]
 4. Tentare di migliorare l'efficienza la creazione della mappa di connettività [V]
 5. Tentare di ridurre le dimensioni del file risultante [V]
 6. Testare il funzionamento di WhereTheWaterFlows
