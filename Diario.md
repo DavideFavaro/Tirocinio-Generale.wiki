@@ -6,7 +6,7 @@
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
 3. Creare un file tiff dalla matrice di connettività
-4. Tentare di creare la matrice a batch+
+4. Tentare di creare la matrice a batch
 5. Testare il funzionamento di WhereTheWaterFlows
 6. Lavorare sull'esercizio
 
