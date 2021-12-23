@@ -1,4 +1,20 @@
-## 22/12/2021 In Presenza
+## 23/12/2021 In Presenza
+
+**Orario**: 8:40 - 13:40
+
+**Tasks**:
+1. Continuare il porting delle funzioni mancanti
+2. Continuare il porting di Runoff
+3. Creare un file tiff dalla matrice di connettività
+4. Tentare di sistemare il problema del peggioramento delle performance su esecuzioni successive
+5. Applicare il sistema di batch alla matrice completa
+6. Lavorare sull'esercizio
+
+
+***
+
+
+## 22/12/2021 Smart
 
 **Orario**: 9:00 - 12:15, 13:00 - 17:00
 
