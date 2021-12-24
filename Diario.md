@@ -6,8 +6,8 @@
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
 3. Creare un file tiff dalla matrice di connettività
-4. Applicare il sistema di batch alla matrice completa
-5. 
+4. Applicare il sistema di batch alla matrice completa [V]
+5. Ottimizzare ulteriormente la matrice [V]
 6. Lavorare sull'esercizio
 
 
