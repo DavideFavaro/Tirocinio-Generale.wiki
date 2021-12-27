@@ -1,6 +1,6 @@
-## 27/12/2021 In Presenza
+## 27/12/2021 Smart
 
-**Orario**: 9:00 - 12:15, 13:00 - 
+**Orario**: 9:00 - 12:15, 13:00 - 16:30
 
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
