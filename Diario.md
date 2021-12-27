@@ -1,13 +1,13 @@
 ## 27/12/2021 In Presenza
 
-**Orario**: 9:00 - 12:15, 
+**Orario**: 9:00 - 12:15, 13:00 - 
 
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
-3. Creare un file tiff dalla matrice di connettività
-4. 
-5. 
+3. Apportare modifiche alla matrice [V]
+4. Controllare la corretezza della matrice [V]
+5. Creare un file tiff dalla matrice di connettività [V]
 6. Lavorare sull'esercizio
 
 
