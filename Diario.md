@@ -8,7 +8,7 @@
 3. Sistemare il tiff [V]
 4. Lavorare sull'esercizio
 5. Testare la selezione delle entry del df [V]
-6. Capire come ottenere le intersezioni dell'area di interesse e l'immagine satellitare
+6. Capire come ottenere le intersezioni dell'area di interesse e l'immagine satellitare [V]
 
 
 ***
