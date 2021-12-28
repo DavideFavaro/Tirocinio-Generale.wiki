@@ -5,7 +5,7 @@
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
-3. Sistemare il tiff
+3. Sistemare il tiff [V]
 4. 
 5. 
 6. Lavorare sull'esercizio
