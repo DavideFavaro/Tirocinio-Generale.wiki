@@ -5,10 +5,10 @@
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
-3. Tentare di implementare il calcolo del flusso tramite raster/matrice
+3. Tentare di implementare il calcolo del flusso tramite raster/matrice [V]
 4. Lavorare sull'esercizio
 5. Tentare di implementare la selezione dell'area di interesse da dati satellitari
-6. 
+6. Tentare di capire come leggere i file .nc
 
 
 ***
