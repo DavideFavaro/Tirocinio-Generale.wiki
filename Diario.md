@@ -1,3 +1,19 @@
+## 30/12/2021 In Presenza
+
+**Orario**: 8:40 - 12:15
+
+**Tasks**:
+1. Continuare il porting delle funzioni mancanti
+2. Continuare il porting di Runoff
+3. Implementare Runoff con l'uso del raster [V]
+4. Capire come ottenere i dati necessari [V]
+5. Implementare le operazioni di Runoff con l'utilizzo di un vettore di punti [V] 
+6. Continuare il porting di Transport
+
+
+***
+
+
 ## 29/12/2021 In Presenza
 
 **Orario**: 8:40 - 13:40
