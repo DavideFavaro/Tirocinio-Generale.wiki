@@ -5,9 +5,9 @@
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
-3. Implementare il calcolo del flusso con la fisica
-4. 
-5. 
+3. Implementare il calcolo del flusso con la fisica [V]
+4. Implementare il calocolo del fluso con la possibilità di più cammini equivalenti [V]
+5. Tentare di creare una matrice tridimensionale invece di un raster
 6. Continuare il porting di Transport
 
 
