@@ -5,7 +5,7 @@
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
-3. Implementare le operazioni con la fisica
+3. Implementare il calcolo del flusso con la fisica
 4. 
 5. 
 6. Continuare il porting di Transport
