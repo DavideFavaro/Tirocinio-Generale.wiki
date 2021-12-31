@@ -1,3 +1,19 @@
+## 31/12/2021 Smart
+
+**Orario**: 9:00 - 12:15
+
+**Tasks**:
+1. Continuare il porting delle funzioni mancanti
+2. Continuare il porting di Runoff
+3. Implementare le operazioni con la fisica
+4. 
+5. 
+6. Continuare il porting di Transport
+
+
+***
+
+
 ## 30/12/2021 In Presenza
 
 **Orario**: 8:40 - 12:15
