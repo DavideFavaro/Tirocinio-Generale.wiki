@@ -5,9 +5,9 @@
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
-3. 
-4. 
-5. Tentare di creare una matrice tridimensionale invece di un raster
+3. Tentare di creare una matrice tridimensionale invece di un raster [V]
+4. Controllare i tempi di esecuzione della funzione [V]
+5. Tentare  di implementare il salvataggio della matrice
 6. Continuare il porting di Transport
 
 
