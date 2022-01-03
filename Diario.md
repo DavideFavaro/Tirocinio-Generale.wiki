@@ -1,3 +1,19 @@
+## 3/1/2022 Smart
+
+**Orario**: 9:10 - 12:15, 
+
+**Tasks**:
+1. Continuare il porting delle funzioni mancanti
+2. Continuare il porting di Runoff
+3. 
+4. 
+5. Tentare di creare una matrice tridimensionale invece di un raster
+6. Continuare il porting di Transport
+
+
+***
+
+
 ## 31/12/2021 Smart
 
 **Orario**: 9:00 - 12:15
