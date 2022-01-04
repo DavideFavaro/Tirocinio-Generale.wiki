@@ -8,7 +8,7 @@
 3. Correggere flow
 4. Capire come gestire i flussi multipli
 5. Tentare  di implementare il salvataggio della matrice
-6. Continuare il porting di Transport
+6. Verificare i risultati dell'implementazione della matrice a quattro dimensioni
 
 
 ***
