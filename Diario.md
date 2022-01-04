@@ -5,10 +5,10 @@
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
-3. Correggere flow
+3. Correggere flow [V]
 4. Capire come gestire i flussi multipli
 5. Tentare  di implementare il salvataggio della matrice
-6. Verificare i risultati dell'implementazione della matrice a quattro dimensioni
+6. Verificare i risultati dell'implementazione della matrice a quattro dimensioni [V]
 
 
 ***
