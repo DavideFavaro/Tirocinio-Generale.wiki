@@ -8,7 +8,7 @@
 3. Capire come gestire l'accumulo di acqua in flow
 4. Capire come gestire i flussi multipli
 5. Testare la creazione della matrice con varie dimensioni dei batch [V]
-6. Tentare  di implementare il salvataggio della matrice come tiff
+6. Tentare  di implementare il salvataggio della matrice come tiff [V]
 
 
 ***
