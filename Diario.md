@@ -1,11 +1,11 @@
 ## 5/01/2022 Smart
 
-**Orario**: 9:00 - 12:15, 13:10 -
+**Orario**: 9:00 - 12:15, 13:10 - 14:10
 
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
-3. Capire come gestire l'accumulo di acqua in flow
+3. Capire come gestire l'accumulo di acqua in flow [V]
 4. Capire come gestire i flussi multipli
 5. Testare la creazione della matrice con varie dimensioni dei batch [V]
 6. Tentare  di implementare il salvataggio della matrice come tiff [V]
