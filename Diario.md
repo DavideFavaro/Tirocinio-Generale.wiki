@@ -1,3 +1,19 @@
+## 5/01/2022 Smart
+
+**Orario**: 9:00 - 12:15, 
+
+**Tasks**:
+1. Continuare il porting delle funzioni mancanti
+2. Continuare il porting di Runoff
+3. Capire come gestire l'accumulo di acqua in flow
+4. Capire come gestire i flussi multipli
+5. Tentare  di implementare il salvataggio della matrice
+6. 
+
+
+***
+
+
 ## 4/01/2022 In Presenza
 
 **Orario**: 8:40 - 13:40
