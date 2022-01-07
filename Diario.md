@@ -1,5 +1,21 @@
 ## 5/01/2022 Smart
 
+**Orario**: 9:00 - 12:15, 13:30
+
+**Tasks**:
+1. Continuare il porting delle funzioni mancanti
+2. Continuare il porting di Runoff
+3. Capire come gestire i flussi multipli
+4. Testare la funzione per il calcolo del flusso
+5. 
+6. 
+
+
+***
+
+
+## 5/01/2022 Smart
+
 **Orario**: 9:00 - 12:15, 13:10 - 14:10
 
 **Tasks**:
