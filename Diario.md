@@ -1,6 +1,6 @@
 ## 8/01/2022 Smart
 
-**Orario**: 9:00 - 12:15, 13:30 - 15:00
+**Orario**: 9:00 - 12:15, 13:00 - 14:00
 
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
@@ -8,7 +8,7 @@
 3. Tentare di sistemare il calcolo del flusso
 4. Capire come gestire i flussi multipli
 5. Testare la funzione per il calcolo del flusso
-6. 
+6. Implementare le funzioni di hashing per le celle adiacenti [V]
 
 
 ***
