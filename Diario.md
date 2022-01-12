@@ -5,8 +5,8 @@
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
-3. Tentare di sistemare il calcolo del flusso
-4. Capire come gestire i flussi multipli
+3. Controllare SpatialGraphs.jl [V]
+4. Tentare di implementare il calcolo dei flussi con SpatialGraphs
 5. Testare la funzione per il calcolo del flusso
 6. Continuare il lavoro sull'esercizio
 
