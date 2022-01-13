@@ -5,10 +5,10 @@
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
-3. Tentare di implementare il calcolo dei flussi con SpatialGraphs
-4. 
-5. Testare la funzione per il calcolo del flusso
-6. Continuare il lavoro sull'esercizio
+3. Capire come rasterizzare i file vettoriali
+4. Tentare di ottenere una matrice delle permeabilità dai file rasterizzati
+5. Tentare di implementare il calcolo dei flussi con SpatialGraphs
+6. Lavorare sull'esercizio
 
 
 ***
