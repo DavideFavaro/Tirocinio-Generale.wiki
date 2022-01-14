@@ -1,6 +1,6 @@
 ## 14/01/2022 Smart
 
-**Orario**: 9:10 - 12:15, 13:10 -
+**Orario**: 9:10 - 12:15, 13:10 - 14:00
 
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
