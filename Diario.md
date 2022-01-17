@@ -1,5 +1,21 @@
 ## 14/01/2022 Smart
 
+**Orario**: 13:10 - 
+
+**Tasks**:
+1. Continuare il porting delle funzioni mancanti
+2. Continuare il porting di Runoff
+3. Capire come rasterizzare i file vettoriali
+4. Tentare di ottenere una matrice delle permeabilità dai file rasterizzati
+5. Tentare di implementare il calcolo dei flussi con SpatialGraphs
+6. Lavorare sull'esercizio
+
+
+***
+
+
+## 14/01/2022 Smart
+
 **Orario**: 9:10 - 12:15, 13:10 - 14:00
 
 **Tasks**:
