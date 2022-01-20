@@ -6,6 +6,22 @@
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
 3. Capire come rasterizzare i file vettoriali
+4. Tentare di implementare una funzione di rasterizzazione
+5. Tentare di ottenere una matrice delle permeabilità dai file rasterizzati
+6. Lavorare sull'esercizio
+
+
+***
+
+
+## 19/01/2022 In presenza
+
+**Orario**: 8:40 - 12:15
+
+**Tasks**:
+1. Continuare il porting delle funzioni mancanti
+2. Continuare il porting di Runoff
+3. Capire come rasterizzare i file vettoriali
 4. Tentare di ottenere una matrice delle permeabilità dai file rasterizzati
 5. Tentare di implementare il calcolo dei flussi con SpatialGraphs
 6. Lavorare sull'esercizio
