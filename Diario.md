@@ -6,7 +6,7 @@
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
 3. Correggere la funzione di rasterizzazione
-4. Ottimizzare la funzione di rasterizzazione 
+4. Ottimizzare la funzione di rasterizzazione [V]
 5. Tentare di ottenere una matrice delle permeabilità dai file rasterizzati
 6. Lavorare sull'esercizio
 
