@@ -1,3 +1,19 @@
+## 24/01/2022 In presenza
+
+**Orario**: 8:40 - 12:15
+
+**Tasks**:
+1. Continuare il porting delle funzioni mancanti
+2. Continuare il porting di Runoff
+3. Tentare di ottenere una matrice delle permeabilità dai file rasterizzati
+4. Lavorare sull'esercizio
+5. 
+6. 
+
+
+***
+
+
 ## 21/01/2022 Smart
 
 **Orario**: 9:00 - 12:15, 13:00 - 14:00
@@ -5,7 +21,7 @@
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
-3. Correggere la funzione di rasterizzazione
+3. Correggere la funzione di rasterizzazione [V]
 4. Ottimizzare la funzione di rasterizzazione [V]
 5. Tentare di ottenere una matrice delle permeabilità dai file rasterizzati
 6. Lavorare sull'esercizio
