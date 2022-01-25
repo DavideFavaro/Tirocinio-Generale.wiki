@@ -6,7 +6,7 @@
 1. Continuare il porting delle funzioni mancanti
 2. Continuare il porting di Runoff
 3. Tentare di ottenere una matrice delle permeabilità dai file rasterizzati
-4. Testare la creazione del grafo da raster
+4. Controllare le funzioni già implementate
 5. Aggiungere commenti e docstrings
 6. Lavorare sull'esercizio
 
