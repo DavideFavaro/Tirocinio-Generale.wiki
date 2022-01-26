@@ -1,6 +1,6 @@
 ## 26/01/2022 In presenza
 
-**Orario**: 9:00 - 12:15, 13:00 -
+**Orario**: 9:00 - 12:15, 13:00 - 14:00
 
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
