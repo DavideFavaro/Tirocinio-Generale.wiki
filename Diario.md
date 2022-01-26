@@ -1,6 +1,6 @@
 ## 26/01/2022 In presenza
 
-**Orario**: 9:00 - 12:15, 
+**Orario**: 9:00 - 12:15, 13:00 -
 
 **Tasks**:
 1. Continuare il porting delle funzioni mancanti
@@ -8,7 +8,7 @@
 3. Tentare di ottenere una matrice delle permeabilità dai file rasterizzati
 4. Controllare le funzioni già implementate
 5. Aggiungere commenti e docstrings
-6. Lavorare sull'esercizio
+6. Creare una versione generica di "expand!" [V]
 
 
 ***
