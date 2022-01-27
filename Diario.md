@@ -1,3 +1,19 @@
+## 27/01/2022 In presenza
+
+**Orario**: 8:40 - 13:15
+
+**Tasks**:
+1. Continuare il porting delle funzioni mancanti
+2. Continuare il porting di Runoff
+3. Tentare di ottenere una matrice delle permeabilità dai file rasterizzati
+4. Controllare le funzioni già implementate
+5. Aggiungere commenti e docstrings
+6. 
+
+
+***
+
+
 ## 26/01/2022 In presenza
 
 **Orario**: 9:00 - 12:15, 13:00 - 14:00
@@ -12,6 +28,7 @@
 
 
 ***
+
 
 ## 25/01/2022 In presenza
 
