@@ -8,7 +8,7 @@
 3. Tentare di ottenere una matrice delle permeabilità dai file rasterizzati
 4. Controllare le funzioni già implementate
 5. Aggiungere commenti e docstrings
-6. 
+6. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni
 
 
 ***
