@@ -3,12 +3,12 @@
 **Orario**: 8:40 - 13:15
 
 **Tasks**:
-1. Continuare il porting delle funzioni mancanti
-2. Continuare il porting di Runoff
-3. Tentare di ottenere una matrice delle permeabilità dai file rasterizzati
-4. Controllare le funzioni già implementate
-5. Aggiungere commenti e docstrings
-6. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni [V]
+1. Continuare il porting di Runoff
+2. Tentare di ottenere una matrice delle permeabilità dai file rasterizzati
+3. Controllare le funzioni già implementate
+4. Aggiungere commenti e docstrings
+5. Implementare una funzione generica per il salvataggio dei raster [V]
+6. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni
 
 
 ***
