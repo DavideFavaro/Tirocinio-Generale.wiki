@@ -8,7 +8,7 @@
 3. Controllare le funzioni già implementate
 4. Aggiungere commenti e docstrings
 5. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni
-6. 
+6. Testare i sistemi di conversione tra indici e coordinate
 
 
 ***
