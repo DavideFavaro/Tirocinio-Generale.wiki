@@ -1,6 +1,6 @@
 ## 31/01/2022 In presenza
 
-**Orario**: 9:00 - 12:15, 
+**Orario**: 9:00 - 12:15
 
 **Tasks**:
 1. Continuare il porting di Runoff
