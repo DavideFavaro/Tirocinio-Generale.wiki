@@ -1,3 +1,19 @@
+## 31/01/2022 In presenza
+
+**Orario**: 9:00 - 12:15, 
+
+**Tasks**:
+1. Continuare il porting di Runoff
+2. Ottenere il grafo del flusso dai file rasterizzati
+3. Controllare le funzioni già implementate
+4. Aggiungere commenti e docstrings
+5. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni
+6. Testare i sistemi di conversione tra indici e coordinate
+
+
+***
+
+
 ## 28/01/2022 In presenza
 
 **Orario**: 8:40 - 13:40
