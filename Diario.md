@@ -5,10 +5,10 @@
 **Tasks**:
 1. Continuare il porting di Runoff
 2. Tentare di implementare la rasterizzazione su aree limitate
-3. Controllare le funzioni già implementate
-4. Aggiungere commenti e docstrings
-5. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni
-6. 
+3. Trovare un modo per semplificare la ricerca di poligoni dato di un punto
+4. Controllare le funzioni già implementate
+5. Aggiungere commenti e docstrings
+6. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni
 
 
 ***
