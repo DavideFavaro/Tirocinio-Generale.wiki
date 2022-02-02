@@ -1,3 +1,19 @@
+## 2/02/2022 In presenza
+
+**Orario**: 8:40 - 13:40
+
+**Tasks**:
+1. Continuare il porting di Runoff
+2. Tentare di implementare la rasterizzazione su aree limitate
+3. Controllare le funzioni già implementate
+4. Aggiungere commenti e docstrings
+5. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni
+6. 
+
+
+***
+
+
 ## 31/01/2022 Smart
 
 **Orario**: 9:00 - 12:15
