@@ -4,8 +4,8 @@
 
 **Tasks**:
 1. Continuare il porting di Runoff
-2. Tentare di implementare la rasterizzazione su aree limitate
-3. Trovare un modo per semplificare la ricerca di poligoni dato di un punto
+2. Controllare se i dati del ccs sono già in un qualche ordine [V]
+3. Trovare un modo per semplificare la ricerca di poligoni dato di un punto [V]
 4. Controllare le funzioni già implementate
 5. Aggiungere commenti e docstrings
 6. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni
