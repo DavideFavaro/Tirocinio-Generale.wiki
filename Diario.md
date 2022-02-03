@@ -4,8 +4,8 @@
 
 **Tasks**:
 1. Continuare il porting di Runoff
-2. Verificare come salvare una struttura ad albero
-3. Tentare di creare la struttura dal ccs
+2. Trovare il pacchetto più adatto per rappresentare l'insieme dei poligoni 
+3. Verificare come salvare una struttura ad albero
 4. Controllare le funzioni già implementate
 5. Aggiungere commenti e docstrings
 6. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni
