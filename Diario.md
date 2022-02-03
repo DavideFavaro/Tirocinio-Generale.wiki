@@ -1,6 +1,6 @@
 ## 3/02/2022 Smart
 
-**Orario**: 9:15 - 12:15,
+**Orario**: 9:15 - 12:15, 13:00 -
 
 **Tasks**:
 1. Continuare il porting di Runoff
