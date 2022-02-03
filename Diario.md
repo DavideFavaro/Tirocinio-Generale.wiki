@@ -1,3 +1,19 @@
+## 3/02/2022 Smart
+
+**Orario**: 9:15 - 12:15,
+
+**Tasks**:
+1. Continuare il porting di Runoff
+2. Verificare come salvare una struttura ad albero
+3. Tentare di creare la struttura dal ccs
+4. Controllare le funzioni già implementate
+5. Aggiungere commenti e docstrings
+6. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni
+
+
+***
+
+
 ## 2/02/2022 In presenza
 
 **Orario**: 8:40 - 13:40
