@@ -1,10 +1,10 @@
 ## 3/02/2022 Smart
 
-**Orario**: 9:15 - 12:15, 13:00 -
+**Orario**: 9:15 - 12:15, 13:00 - 15:00
 
 **Tasks**:
 1. Continuare il porting di Runoff
-2. Trovare il pacchetto più adatto per rappresentare l'insieme dei poligoni 
+2. Trovare il pacchetto più adatto per rappresentare l'insieme dei poligoni [V]
 3. Verificare come salvare una struttura ad albero
 4. Controllare le funzioni già implementate
 5. Aggiungere commenti e docstrings
