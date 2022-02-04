@@ -1,6 +1,6 @@
 ## 4/02/2022 In presenza
 
-**Orario**: 8:40 - 13:40
+**Orario**: 8:40 - 14:10
 
 **Tasks**:
 1. Continuare il porting di Runoff
