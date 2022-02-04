@@ -1,3 +1,19 @@
+## 4/02/2022 In presenza
+
+**Orario**: 8:40 - 14:10
+
+**Tasks**:
+1. Continuare il porting di Runoff
+2. Testare la creazione e l'utilizzo della struttura dati
+3. Verificare come salvare una struttura ad albero
+4. Controllare le funzioni già implementate
+5. Aggiungere commenti e docstrings
+6. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni
+
+
+***
+
+
 ## 3/02/2022 Smart
 
 **Orario**: 9:15 - 12:15, 13:00 - 15:00
