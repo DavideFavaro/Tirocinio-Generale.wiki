@@ -4,7 +4,7 @@
 
 **Tasks**:
 1. Continuare il porting di Runoff
-2. Testare la creazione e l'utilizzo della struttura dati
+2. Testare la creazione e l'utilizzo della struttura dati [V]
 3. Verificare come salvare una struttura ad albero
 4. Controllare le funzioni già implementate
 5. Aggiungere commenti e docstrings
