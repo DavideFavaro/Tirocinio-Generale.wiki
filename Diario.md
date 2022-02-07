@@ -7,7 +7,7 @@
 2. Verificare se il problema dipende dal mbr [V]
 3. Verificare se il problema dipende da un qualche poligono [V]
 4. Controllare "IndexedGraphs.jl"
-5. Testare la rasterizzazioone di poligoni diagonalmente adiacenti
+5. Testare la rasterizzazioone di poligoni diagonalmente adiacenti [V]
 6. Testare la creazione del grafo su un subset dei dati
 
 
