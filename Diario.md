@@ -1,3 +1,19 @@
+## 7/02/2022 Smart
+
+**Orario**: 8:00 - 12:15, 
+
+**Tasks**:
+1. Continuare il porting di Runoff
+2. Tentare di sistemare le struttura dati
+3. Testare la creazione e l'utilizzo della struttura dati [V]
+4. Controllare le funzioni già implementate
+5. Aggiungere commenti e docstrings
+6. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni
+
+
+***
+
+
 ## 4/02/2022 In presenza
 
 **Orario**: 8:40 - 14:10
@@ -5,7 +21,7 @@
 **Tasks**:
 1. Continuare il porting di Runoff
 2. Testare la creazione e l'utilizzo della struttura dati [V]
-3. Verificare come salvare una struttura ad albero
+3. Verificare come salvare una struttura ad albero [V]
 4. Controllare le funzioni già implementate
 5. Aggiungere commenti e docstrings
 6. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni
