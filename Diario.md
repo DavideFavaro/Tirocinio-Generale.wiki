@@ -1,11 +1,11 @@
 ## 7/02/2022 Smart
 
-**Orario**: 8:00 - 12:15, 
+**Orario**: 8:00 - 12:15, 13:30 -
 
 **Tasks**:
 1. Sistemare RTree
-2. Verificare se il problema dipende dal mbr
-3. Verificare se il problema dipende da un qualche poligono
+2. Verificare se il problema dipende dal mbr [V]
+3. Verificare se il problema dipende da un qualche poligono [V]
 4. Controllare "IndexedGraphs.jl"
 5. Testare la rasterizzazioone di poligoni diagonalmente adiacenti
 6. Testare la creazione del grafo su un subset dei dati
