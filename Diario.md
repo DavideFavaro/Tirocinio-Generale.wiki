@@ -3,12 +3,12 @@
 **Orario**: 8:00 - 12:15, 
 
 **Tasks**:
-1. Continuare il porting di Runoff
-2. Tentare di sistemare le struttura dati
-3. Testare la creazione e l'utilizzo della struttura dati [V]
-4. Controllare le funzioni già implementate
-5. Aggiungere commenti e docstrings
-6. Sistemare la creazione e il salvataggio dei raster nelle varie funzioni
+1. Sistemare RTree
+2. Verificare se il problema dipende dal mbr
+3. Verificare se il problema dipende da un qualche poligono
+4. Controllare "IndexedGraphs.jl"
+5. Testare la rasterizzazioone di poligoni diagonalmente adiacenti
+6. Testare la creazione del grafo su un subset dei dati
 
 
 ***
