@@ -1,6 +1,6 @@
 ## 7/02/2022 Smart
 
-**Orario**: 8:00 - 12:15, 13:30 -
+**Orario**: 8:00 - 12:15, 13:30 - 16:00
 
 **Tasks**:
 1. Sistemare RTree
