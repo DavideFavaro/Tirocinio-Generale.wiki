@@ -3,12 +3,12 @@
 **Orario**: 8:40 - 14:10
 
 **Tasks**:
-1. Sistemare RTree
-2. Tentare di effettuare il plot dell'albero
-3. Testare la creazione del grafo su un subset dei dati
-4. Controllare "IndexedGraphs.jl"
-5. Implementare la nuova versione del calcolo del flusso
-6. 
+1. Sistemare RTree [V]
+2. Sistemare la ricerca di valori nell'abero
+3. Tentare di effettuare il plot dell'albero
+4. Testare la creazione del grafo su un subset dei dati
+5. Controllare "IndexedGraphs.jl"
+6. Implementare la nuova versione del calcolo del flusso
 
 
 ***
