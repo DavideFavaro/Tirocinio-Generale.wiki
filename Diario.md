@@ -1,3 +1,19 @@
+## 8/02/2022 Smart
+
+**Orario**: 8:40 - 14:10
+
+**Tasks**:
+1. Sistemare RTree
+2. Tentare di effettuare il plot dell'albero
+3. Testare la creazione del grafo su un subset dei dati
+4. Controllare "IndexedGraphs.jl"
+5. Implementare la nuova versione del calcolo del flusso
+6. 
+
+
+***
+
+
 ## 7/02/2022 Smart
 
 **Orario**: 8:00 - 12:15, 13:30 - 16:00
