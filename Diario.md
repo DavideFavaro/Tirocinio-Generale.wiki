@@ -5,7 +5,7 @@
 **Tasks**:
 1. Sistemare RTree [V]
 2. Sistemare la ricerca di valori nell'abero
-3. Tentare di effettuare il plot dell'albero
+3. Tentare di effettuare il plot dell'albero [V]
 4. Testare la creazione del grafo su un subset dei dati
 5. Controllare "IndexedGraphs.jl"
 6. Implementare la nuova versione del calcolo del flusso
