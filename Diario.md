@@ -1,6 +1,6 @@
 ## 9/02/2022 In presenza
 
-**Orario**: 9:00 - 12:15, 13:00 -
+**Orario**: 9:00 - 12:15, 13:00 - 15:00
 
 **Tasks**:
 1. Sistemare la ricerca di valori nell'abero
