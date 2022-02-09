@@ -1,3 +1,19 @@
+## 9/02/2022 In presenza
+
+**Orario**: 9:00 - 12:15, 
+
+**Tasks**:
+1. Sistemare la ricerca di valori nell'abero
+2. Testare la creazione del grafo su un subset dei dati
+3. Implementare la nuova versione del calcolo del flusso
+4. 
+5. 
+6. 
+
+
+***
+
+
 ## 8/02/2022 In presenza
 
 **Orario**: 8:40 - 14:10
