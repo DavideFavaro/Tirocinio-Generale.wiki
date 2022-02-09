@@ -1,14 +1,14 @@
 ## 9/02/2022 In presenza
 
-**Orario**: 9:00 - 12:15, 
+**Orario**: 9:00 - 12:15, 13:00 -
 
 **Tasks**:
 1. Sistemare la ricerca di valori nell'abero
-2. Testare la creazione del grafo su un subset dei dati
-3. Implementare la nuova versione del calcolo del flusso
-4. 
-5. 
-6. 
+2. Implementare la ricerca dei poligoni più vicini ad un punto o rettangolo
+3. Implementare ua funzione per il calcolo delle distanze [V]
+4. Testare la creazione del grafo su un subset dei dati
+5. Controllare "IndexedGraphs.jl"
+6. Implementare la nuova versione del calcolo del flusso
 
 
 ***
