@@ -7,7 +7,7 @@
 2. Implementare la ricerca dei poligoni più vicini ad un punto o rettangolo
 3. Implementare ua funzione per il calcolo delle distanze [V]
 4. Testare la creazione del grafo su un subset dei dati
-5. Controllare "IndexedGraphs.jl"
+5. Controllare "IndexedGraphs.jl" [V]
 6. Implementare la nuova versione del calcolo del flusso
 
 
