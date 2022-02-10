@@ -1,9 +1,9 @@
-## 10/02/2022 Smart
+## 10/02/2022 In Presenza
 
-**Orario**: 9:00 - 12:15, 13:00 - 15:00
+**Orario**: 8:40 - 13:15
 
 **Tasks**:
-1. Sistemare la ricerca di valori nell'abero
+1. Sistemare la ricerca di valori nell'albero
 2. Sistemare la ricerca per aree
 3. Implementare la ricerca dei poligoni più vicini ad un punto o rettangolo
 4. Testare la creazione del grafo su un subset dei dati
@@ -19,7 +19,7 @@
 **Orario**: 9:00 - 12:15, 13:00 - 15:00
 
 **Tasks**:
-1. Sistemare la ricerca di valori nell'abero
+1. Sistemare la ricerca di valori nell'albero
 2. Implementare la ricerca dei poligoni più vicini ad un punto o rettangolo
 3. Implementare una funzione per il calcolo delle distanze [V]
 4. Testare la creazione del grafo su un subset dei dati
