@@ -7,7 +7,7 @@
 2. Sistemare la ricerca per aree
 3. Implementare la ricerca dei poligoni più vicini ad un punto o rettangolo
 4. Testare la creazione del grafo su un subset dei dati
-5. 
+5. Trovare tutti i poligoni intersecati dallo shapefile "sette_sorelle" [V]
 6. Implementare la nuova versione del calcolo del flusso
 
 
