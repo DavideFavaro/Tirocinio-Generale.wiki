@@ -1,3 +1,19 @@
+## 10/02/2022 Smart
+
+**Orario**: 9:00 - 12:15, 13:00 - 15:00
+
+**Tasks**:
+1. Sistemare la ricerca di valori nell'abero
+2. Sistemare la ricerca per aree
+3. Implementare la ricerca dei poligoni più vicini ad un punto o rettangolo
+4. Testare la creazione del grafo su un subset dei dati
+5. 
+6. Implementare la nuova versione del calcolo del flusso
+
+
+***
+
+
 ## 9/02/2022 Smart
 
 **Orario**: 9:00 - 12:15, 13:00 - 15:00
@@ -5,7 +21,7 @@
 **Tasks**:
 1. Sistemare la ricerca di valori nell'abero
 2. Implementare la ricerca dei poligoni più vicini ad un punto o rettangolo
-3. Implementare ua funzione per il calcolo delle distanze [V]
+3. Implementare una funzione per il calcolo delle distanze [V]
 4. Testare la creazione del grafo su un subset dei dati
 5. Controllare "IndexedGraphs.jl" [V]
 6. Implementare la nuova versione del calcolo del flusso
