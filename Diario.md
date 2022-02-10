@@ -4,7 +4,7 @@
 
 **Tasks**:
 1. Sistemare la ricerca di valori nell'albero
-2. Sistemare la ricerca per aree
+2. Sistemare la ricerca per aree [V]
 3. Implementare la ricerca dei poligoni più vicini ad un punto o rettangolo
 4. Testare la creazione del grafo su un subset dei dati
 5. Trovare tutti i poligoni intersecati dallo shapefile "sette_sorelle" [V]
