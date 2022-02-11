@@ -1,6 +1,6 @@
 ## 11/02/2022 In Presenza
 
-**Orario**: 8:40 - 13:40
+**Orario**: 8:40 - 14:10
 
 **Tasks**:
 1. Sistemare la ricerca di valori nell'albero
