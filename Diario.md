@@ -1,3 +1,19 @@
+## 11/02/2022 In Presenza
+
+**Orario**: 8:40 - 13:40
+
+**Tasks**:
+1. Sistemare la ricerca di valori nell'albero
+2. Modificare l'albero in modo che contenga Dicts o Named Tuples
+3. Implementare la ricerca dei poligoni più vicini ad un punto o rettangolo
+4. Testare la creazione del grafo su un subset dei dati
+5. 
+6. Implementare la nuova versione del calcolo del flusso
+
+
+***
+
+
 ## 10/02/2022 In Presenza
 
 **Orario**: 8:40 - 13:15
