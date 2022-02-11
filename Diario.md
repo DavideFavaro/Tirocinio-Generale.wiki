@@ -6,7 +6,7 @@
 1. Sistemare la ricerca di valori nell'albero
 2. Modificare l'albero in modo che contenga Dicts o Named Tuples [V]
 3. Implementare la ricerca dei poligoni più vicini ad un punto o rettangolo
-4. Sistemare la rasterizzazione di un gruppo di poligoni attraverso un sorting per dimensione
+4. Sistemare la rasterizzazione di un gruppo di poligoni attraverso un sorting per dimensione [V]
 5. Testare la creazione del grafo su un subset dei dati
 6. Implementare la nuova versione del calcolo del flusso
 
