@@ -4,7 +4,7 @@
 
 **Tasks**:
 1. Sistemare la ricerca di valori nell'albero
-2. Modificare l'albero in modo che contenga Dicts o Named Tuples
+2. Modificare l'albero in modo che contenga Dicts o Named Tuples [V]
 3. Implementare la ricerca dei poligoni più vicini ad un punto o rettangolo
 4. Testare la creazione del grafo su un subset dei dati
 5. 
