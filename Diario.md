@@ -6,7 +6,7 @@
 1. Controllo generale sullo stato dei vari moduli [V]
 2. Sistemare le funzioni già implementate
 3. Aggiungere commenti e docstrings
-4. 
+4. Sistemare modulo Noise
 5. Testare la creazione del grafo su un subset dei dati
 6. Implementare la nuova versione del calcolo del flusso
 
