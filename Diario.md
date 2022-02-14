@@ -1,11 +1,11 @@
 ## 14/02/2022 Smart
 
-**Orario**: 9:00 - 12:15, 
+**Orario**: 9:00 - 12:15, 13:00 -
 
 **Tasks**:
-1. 
-2. 
-3. 
+1. Controllo generale sullo stato dei vari moduli [V]
+2. Sistemare le funzioni già implementate
+3. Aggiungere commenti e docstrings
 4. 
 5. Testare la creazione del grafo su un subset dei dati
 6. Implementare la nuova versione del calcolo del flusso
