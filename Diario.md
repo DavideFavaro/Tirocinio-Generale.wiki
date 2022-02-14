@@ -1,6 +1,6 @@
 ## 14/02/2022 Smart
 
-**Orario**: 9:00 - 12:15, 13:00 -
+**Orario**: 9:00 - 12:15, 13:00 - 15:15
 
 **Tasks**:
 1. Controllo generale sullo stato dei vari moduli [V]
