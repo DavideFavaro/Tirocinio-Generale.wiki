@@ -3,10 +3,10 @@
 **Orario**: 8:40 - 13:40
 
 **Tasks**:
-1. Sistemare le funzioni già implementate
-2. 
+1. Sistemare il calcolo della viewshed in Light.jl [V]
+2. Tentare di ottimizzare e correggere Noise.jl
 3. Aggiungere commenti e docstrings
-4. Sistemare modulo Noise
+4. 
 5. Testare la creazione del grafo su un subset dei dati
 6. Implementare la nuova versione del calcolo del flusso
 
