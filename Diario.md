@@ -3,8 +3,8 @@
 **Orario**: 8:40 - 13:40
 
 **Tasks**:
-1. 
-2. Sistemare le funzioni già implementate
+1. Sistemare le funzioni già implementate
+2. 
 3. Aggiungere commenti e docstrings
 4. Sistemare modulo Noise
 5. Testare la creazione del grafo su un subset dei dati
