@@ -1,9 +1,25 @@
+## 16/02/2022 Smart
+
+**Orario**: 9:00 - 12:15, 
+
+**Tasks**:
+1. Sistemare il calcolo della viewshed in Light.jl
+2. Correggere i risultati di Noise.jl
+3. 
+4. Aggiungere commenti e docstrings
+5. Testare la creazione del grafo su un subset dei dati
+6. Implementare la nuova versione del calcolo del flusso
+
+
+***
+
+
 ## 15/02/2022 In Presenza
 
 **Orario**: 8:40 - 13:40
 
 **Tasks**:
-1. Sistemare il calcolo della viewshed in Light.jl [V]
+1. Sistemare il calcolo della viewshed in Light.jl
 2. Tentare di ottimizzare Noise.jl [V]
 3. Correggere i risultati di Noise.jl
 4. Aggiungere commenti e docstrings
