@@ -1,6 +1,6 @@
 ## 16/02/2022 Smart
 
-**Orario**: 9:00 - 12:15, 
+**Orario**: 9:00 - 12:15, 13:00 -
 
 **Tasks**:
 1. Sistemare il calcolo della viewshed in Light.jl
