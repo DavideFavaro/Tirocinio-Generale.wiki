@@ -4,7 +4,7 @@
 
 **Tasks**:
 1. Sistemare il calcolo della viewshed in Light.jl
-2. Ottimizzare Light.jl
+2. Ottimizzare Light.jl [V]
 3. Correggere i risultati di Noise.jl
 4. Aggiungere commenti e docstrings
 5. Testare la creazione del grafo su un subset dei dati
