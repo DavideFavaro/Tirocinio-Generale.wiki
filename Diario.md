@@ -1,3 +1,19 @@
+## 21/02/2022 In Presneza
+
+**Orario**: 8:40 - 13:40
+
+**Tasks**:
+1. Implementare il calcolo della viewshed appoggiandosi ad altri linguaggi
+2. Implementare il calcolo del flusso appoggiandosi ad altri linguaggi
+3. 
+4.
+5. 
+6. 
+
+
+***
+
+
 ## 18/02/2022 In Presneza
 
 **Orario**: 8:40 - 13:40
