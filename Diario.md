@@ -1,6 +1,6 @@
-## 21/02/2022 In Presneza
+## 22/02/2022 Smart
 
-**Orario**: 9:10 - 12:15, 13:00 - 
+**Orario**: 9:10 - 12:15, 13:00 - 17:10
 
 **Tasks**:
 1. Implementare il calcolo della viewshed appoggiandosi ad altri linguaggi
