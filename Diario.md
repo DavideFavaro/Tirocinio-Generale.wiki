@@ -1,6 +1,6 @@
 ## 21/02/2022 In Presneza
 
-**Orario**: 9:10 - 12:15, 
+**Orario**: 9:10 - 12:15, 13:00 - 
 
 **Tasks**:
 1. Implementare il calcolo della viewshed appoggiandosi ad altri linguaggi
