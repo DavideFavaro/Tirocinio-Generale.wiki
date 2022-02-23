@@ -5,9 +5,9 @@
 **Tasks**:
 1. Implementare il calcolo della viewshed appoggiandosi ad altri linguaggi
 2. Implementare il calcolo del flusso appoggiandosi ad altri linguaggi
-3. Controllare come accedere alle funzionalità di GRASS
-4. Controllare come utilizzare PyCall
-5. Tentare di importare ed utilizzare la libreria "qgis" da Julia atraverso python
+3. Controllare come accedere alle funzionalità di GRASS [V]
+4. Controllare come utilizzare PyCall [V]
+5. Tentare di importare ed utilizzare la libreria "qgis" da Julia atraverso python [V]
 6. Testare il metodo per il calcolo del flusso 
 
 
