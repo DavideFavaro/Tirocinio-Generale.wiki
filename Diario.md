@@ -1,3 +1,19 @@
+## 23/02/2022 Smart
+
+**Orario**: 8:40 - 13:40
+
+**Tasks**:
+1. Implementare il calcolo della viewshed appoggiandosi ad altri linguaggi
+2. Implementare il calcolo del flusso appoggiandosi ad altri linguaggi
+3. Controllare come accedere alle funzionalità di GRASS
+4. Controllare come utilizzare PyCall
+5. Tentare di importare ed utilizzare la libreria "qgis" da Julia atraverso python
+6. Testare il metodo per il calcolo del flusso 
+
+
+***
+
+
 ## 22/02/2022 Smart
 
 **Orario**: 9:10 - 12:15, 13:00 - 17:10
