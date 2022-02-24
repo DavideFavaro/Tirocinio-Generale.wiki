@@ -1,13 +1,13 @@
 ## 23/02/2022 In Presenza
 
-**Orario**: 8:40 - 13:40
+**Orario**: 9:00 - 12:15
 
 **Tasks**:
 1. Implementare il calcolo della viewshed appoggiandosi ad altri linguaggi
 2. Implementare il calcolo del flusso appoggiandosi ad altri linguaggi
-3. Controllare come accedere alle funzionalità di GRASS [V]
-4. Controllare come utilizzare PyCall [V]
-5. Tentare di importare ed utilizzare la libreria "qgis" da Julia atraverso python [V]
+3. Capire come utilizzare le funzioni per effettuare il calcolo
+4. Testare il funzionamento di expand!
+5. Aggiungere commenti e docstrings
 6. Testare il metodo per il calcolo del flusso 
 
 
