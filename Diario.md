@@ -7,7 +7,7 @@
 2. Implementare il calcolo del flusso appoggiandosi ad altri linguaggi
 3. Capire come inizializzare "qgis"
 4. Capire come utilizzare le funzioni per effettuare il calcolo
-5. Testare il funzionamento di expand!
+5. Testare di sistemare il calocolo del rumore
 6. Tentare di ottimizzare il calcolo del rumore 
 
 
