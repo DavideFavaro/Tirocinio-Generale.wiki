@@ -8,7 +8,7 @@
 3. Capire come inizializzare "qgis"
 4. Capire come utilizzare le funzioni per effettuare il calcolo
 5. Testare di sistemare il calcolo del rumore
-6. 
+6. Spostare la creazione e gestione dell'albero in un modulo a parte [V]
 
 
 ***
