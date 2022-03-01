@@ -1,3 +1,19 @@
+## 1/03/2022 Smart
+
+**Orario**: 9:00 - 12:15, 
+
+**Tasks**:
+1. Implementare il calcolo della viewshed appoggiandosi ad altri linguaggi
+2. Implementare il calcolo del flusso appoggiandosi ad altri linguaggi
+3. Capire come inizializzare "qgis"
+4. Capire come utilizzare le funzioni per effettuare il calcolo
+5. Testare di sistemare il calcolo del rumore
+6. 
+
+
+***
+
+
 ## 28/02/2022 In Presenza
 
 **Orario**: 8:40 - 13:40
@@ -8,7 +24,7 @@
 3. Capire come inizializzare "qgis"
 4. Capire come utilizzare le funzioni per effettuare il calcolo
 5. Testare di sistemare il calcolo del rumore
-6. Tentare di ottimizzare ulteriormente Noise.jl
+6. Tentare di ottimizzare ulteriormente Noise.jl [V]
 
 
 ***
