@@ -1,6 +1,6 @@
 ## 1/03/2022 Smart
 
-**Orario**: 9:00 - 12:15, 
+**Orario**: 9:00 - 12:15, 13:00 -
 
 **Tasks**:
 1. Implementare il calcolo della viewshed appoggiandosi ad altri linguaggi
