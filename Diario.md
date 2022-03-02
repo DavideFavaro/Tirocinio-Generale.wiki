@@ -4,7 +4,7 @@
 
 **Tasks**:
 1. Testare l'uso degli artefatti per richiamare le funzioni di grass
-2. Creare una nuova repository
+2. Creare una nuova repository [V]
 3. Creare un notebook Jupyter per il progetto
 4. Creare un notebook Pluto per il progetto
 5. Testare di sistemare il calcolo del rumore
