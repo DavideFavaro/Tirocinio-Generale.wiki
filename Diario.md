@@ -7,8 +7,8 @@
 2. Creare una nuova repository [V]
 3. Creare un notebook Jupyter per il progetto
 4. Creare un notebook Pluto per il progetto
-5. Testare di sistemare il calcolo del rumore
-6. 
+5. Sistemare la raccolta di dati [V]
+6. Testare di sistemare il calcolo del rumore
 
 
 ***
