@@ -1,14 +1,14 @@
 ## 3/03/2022 Smart
 
-**Orario**: 9:00 - 12:15,
+**Orario**: 9:00 - 12:15, 13:30 - 18:00
 
 **Tasks**:
 1. Testare l'uso degli artefatti per richiamare le funzioni di grass
 2. Creare un notebook Pluto per il progetto
 3. Creare un notebook Jupyter per il progetto
-4. Testare di sistemare il calcolo del rumore
-5. 
-6. 
+4. Sistemare il codice
+5. Aggiungere commenti e docstrings
+6. Testare di sistemare il calcolo del rumore
 
 
 ***
