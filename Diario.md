@@ -1,3 +1,19 @@
+## 3/03/2022 In presenza
+
+**Orario**: 9:00 - 12:15,
+
+**Tasks**:
+1. Testare l'uso degli artefatti per richiamare le funzioni di grass
+2. Creare un notebook Pluto per il progetto
+3. Creare un notebook Jupyter per il progetto
+4. Testare di sistemare il calcolo del rumore
+5. 
+6. 
+
+
+***
+
+
 ## 2/03/2022 In presenza
 
 **Orario**: 8:40 - 13:40
