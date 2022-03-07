@@ -1,6 +1,6 @@
 ## 7/03/2022 Smart
 
-**Orario**: 9:10 - 12:15,
+**Orario**: 9:10 - 12:15, 13:00 -
 
 **Tasks**:
 1. Testare l'uso degli artefatti per richiamare le funzioni di grass
