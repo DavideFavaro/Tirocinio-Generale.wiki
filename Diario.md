@@ -1,6 +1,6 @@
 ## 9/03/2022 In presenza
 
-**Orario**: 9:00 - 12:15, 
+**Orario**: 9:00 - 12:15, 13:10 - 16:00
 
 **Tasks**:
 1. Testare l'uso degli artefatti per richiamare le funzioni di grass
