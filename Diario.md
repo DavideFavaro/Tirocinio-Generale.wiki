@@ -6,7 +6,7 @@
 1. Testare l'uso degli artefatti per richiamare le funzioni di grass
 2. Aggiornare i notebook del progetto
 3. Tentare di sistemare il calcolo dell'attenuazione atmosferica
-4. Controllare Kriging.jl
+4. Controllare GeoStats per il kriging
 5. Testare altri metodi per il calcolo della viewshed
 6. Testare e sistemare il calcolo del rumore
 
