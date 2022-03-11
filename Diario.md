@@ -7,7 +7,7 @@
 2. Creare un notebook Pluto per il progetto
 3. Creare un notebook Jupyter per il progetto
 4. Controllare Kriging.jl
-5. 
+5. Testare altri metodi per il calcolo della viewshed
 6. Testare e sistemare il calcolo del rumore
 
 
