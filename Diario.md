@@ -6,9 +6,9 @@
 1. Testare l'uso degli artefatti per richiamare le funzioni di grass
 2. Creare un notebook Pluto per il progetto
 3. Creare un notebook Jupyter per il progetto
-4. Sistemare il codice
-5. Aggiungere commenti e docstrings
-6. Testare di sistemare il calcolo del rumore
+4. Controllare Kriging.jl
+5. 
+6. Testare e sistemare il calcolo del rumore
 
 
 ***
@@ -24,7 +24,7 @@
 3. Creare un notebook Jupyter per il progetto
 4. Sistemare il codice
 5. Aggiungere commenti e docstrings
-6. Testare di sistemare il calcolo del rumore
+6. Testare e sistemare il calcolo del rumore
 
 
 ***
@@ -40,7 +40,7 @@
 3. Creare un notebook Jupyter per il progetto
 4. Sistemare il codice
 5. Aggiungere commenti e docstrings
-6. Testare di sistemare il calcolo del rumore
+6. Testare e sistemare il calcolo del rumore
 
 
 ***
@@ -56,7 +56,7 @@
 3. Creare un notebook Jupyter per il progetto
 4. Sistemare il codice
 5. Aggiungere commenti e docstrings
-6. Testare di sistemare il calcolo del rumore
+6. Testare e sistemare il calcolo del rumore
 
 
 ***
@@ -72,7 +72,7 @@
 3. Creare un notebook Jupyter per il progetto
 4. Sistemare il codice
 5. Aggiungere commenti e docstrings
-6. Testare di sistemare il calcolo del rumore
+6. Testare e sistemare il calcolo del rumore
 
 
 ***
@@ -88,7 +88,7 @@
 3. Creare un notebook Jupyter per il progetto
 4. Sistemare il codice
 5. Aggiungere commenti e docstrings
-6. Testare di sistemare il calcolo del rumore
+6. Testare e sistemare il calcolo del rumore
 
 
 ***
@@ -104,7 +104,7 @@
 3. Creare un notebook Jupyter per il progetto
 4. Sistemare il codice
 5. Aggiungere commenti e docstrings
-6. Testare di sistemare il calcolo del rumore
+6. Testare e sistemare il calcolo del rumore
 
 
 ***
@@ -120,7 +120,7 @@
 3. Creare un notebook Jupyter per il progetto
 4. Creare un notebook Pluto per il progetto
 5. Sistemare la raccolta di dati [V]
-6. Testare di sistemare il calcolo del rumore
+6. Testare e sistemare il calcolo del rumore
 
 
 ***
@@ -135,7 +135,7 @@
 2. Implementare il calcolo del flusso appoggiandosi ad altri linguaggi
 3. Capire come inizializzare "qgis"
 4. Capire come utilizzare le funzioni per effettuare il calcolo
-5. Testare di sistemare il calcolo del rumore
+5. Testare e sistemare il calcolo del rumore
 6. Spostare la creazione e gestione dell'albero in un modulo a parte [V]
 
 
@@ -151,7 +151,7 @@
 2. Implementare il calcolo del flusso appoggiandosi ad altri linguaggi
 3. Capire come inizializzare "qgis"
 4. Capire come utilizzare le funzioni per effettuare il calcolo
-5. Testare di sistemare il calcolo del rumore
+5. Testare e sistemare il calcolo del rumore
 6. Tentare di ottimizzare ulteriormente Noise.jl [V]
 
 
@@ -167,7 +167,7 @@
 2. Implementare il calcolo del flusso appoggiandosi ad altri linguaggi
 3. Capire come inizializzare "qgis"
 4. Capire come utilizzare le funzioni per effettuare il calcolo
-5. Testare di sistemare il calcolo del rumore
+5. Testare e sistemare il calcolo del rumore
 6. Tentare di ottimizzare il calcolo del rumore [V]
 
 
