@@ -5,7 +5,7 @@
 **Tasks**:
 1. Testare l'uso degli artefatti per richiamare le funzioni di grass
 2. Sistemare raccolta dati per il Trentino [V]
-3. Tentare di sistemare il calcolo dell'attenuazione atmosferica
+3. Tentare di sistemare il problema con la raccolta dei dati del Trentino [V]
 4. Controllare GeoStats per il kriging [V]
 5. Testare altri metodi per il calcolo della viewshed
 6. Testare e sistemare il calcolo del rumore
